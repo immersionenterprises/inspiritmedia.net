@@ -109,8 +109,8 @@
   .cherub-detail .virtue{color:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:.78rem}
   .cherub-detail p{margin:6px 0 0}
   .cherub-detail.with-photo{display:flex;gap:16px;align-items:flex-start}
-  .cherub-detail .detail-photo{width:148px;height:185px;object-fit:cover;border-radius:10px;flex:none;border:1px solid var(--gold-soft)}
-  @media (max-width:560px){ .cherub-detail .detail-photo{width:112px;height:140px} }
+  .cherub-detail .detail-photo{width:148px;height:197px;object-fit:contain;background:linear-gradient(180deg,#f7e8ff,#ffe9f3);border-radius:10px;flex:none;border:1px solid var(--gold-soft)}
+  @media (max-width:560px){ .cherub-detail .detail-photo{width:112px;height:149px} }
 
   .list{margin:0;padding:0;list-style:none}
   .list li{display:flex;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
@@ -156,7 +156,7 @@
   .pill{display:inline-block;background:var(--gold-bg);border:1px solid var(--gold-soft);color:var(--gold);border-radius:999px;padding:3px 12px;font-size:.76rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;vertical-align:middle}
   .cast{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
   .cast-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:13px 15px;box-shadow:var(--shadow)}
-  .cast-card .cast-photo{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 50%;border-radius:8px;margin-bottom:9px}
+  .cast-card .cast-photo{width:100%;aspect-ratio:3/4;object-fit:contain;object-position:50% 50%;background:linear-gradient(180deg,#f7e8ff,#ffe9f3);border-radius:8px;margin-bottom:9px}
   .cast-card b{display:block;font-size:1rem}
   .cast-card span{color:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:.72rem}
   .list a.ext{color:var(--accent);font-weight:700;white-space:nowrap}
@@ -339,13 +339,13 @@
     <h2 class="subh">The picture books <span class="pill">In development</span></h2>
     <p class="lede"><em>Cherubs in Training</em> is a picture-book series in development: short, gentle adventures for the very youngest readers, where each cherub's own story teaches the virtue they carry.</p>
     <div class="cast">
-      <div class="cast-card"><img class="cast-photo" src="assets/jesse-justice-portrait.webp" srcset="assets/jesse-justice-portrait-480.webp 480w, assets/jesse-justice-portrait.webp 720w, assets/jesse-justice-portrait-1080.webp 1080w" sizes="(max-width: 600px) 45vw, 250px" width="720" height="900" loading="lazy" alt="Jesse Justice, the cherub who teaches Justice, sitting in his golden chariot and holding his glowing star" /><span>Virtue · Justice</span><b>Jesse Justice</b></div>
-      <div class="cast-card"><img class="cast-photo" src="assets/thomas-truth-portrait.webp" srcset="assets/thomas-truth-portrait-480.webp 480w, assets/thomas-truth-portrait.webp 720w, assets/thomas-truth-portrait-1080.webp 1080w" sizes="(max-width: 600px) 45vw, 250px" width="720" height="900" loading="lazy" alt="Thomas Truth, the cherub who teaches Truth, riding his skateboard through a flower meadow as his white dove flies beside him" /><span>Virtue · Truth</span><b>Thomas Truth</b></div>
-      <div class="cast-card"><img class="cast-photo" src="assets/hannah-hope-portrait.webp" srcset="assets/hannah-hope-portrait-480.webp 480w, assets/hannah-hope-portrait.webp 720w, assets/hannah-hope-portrait-1080.webp 1080w" sizes="(max-width: 600px) 45vw, 250px" width="720" height="900" loading="lazy" alt="Hannah Hope, the cherub who teaches Hope, hugging an orange kitten in a sunny meadow, her gold-maned lion resting beside her and a butterfly overhead" /><span>Virtue · Hope</span><b>Hannah Hope</b></div>
-      <div class="cast-card"><img class="cast-photo" src="assets/francesca-faith-portrait.webp" srcset="assets/francesca-faith-portrait-480.webp 480w, assets/francesca-faith-portrait.webp 720w, assets/francesca-faith-portrait-1080.webp 1080w" sizes="(max-width: 600px) 45vw, 250px" width="720" height="900" loading="lazy" alt="Francesca Faith, the cherub who teaches Faith, riding her blue seahorse through golden clouds with her golden fish swimming above" /><span>Virtue · Faith</span><b>Francesca Faith</b></div>
-      <div class="cast-card"><img class="cast-photo" src="assets/peter-patience-portrait.webp" srcset="assets/peter-patience-portrait-480.webp 480w, assets/peter-patience-portrait.webp 720w, assets/peter-patience-portrait-1080.webp 1080w" sizes="(max-width: 600px) 45vw, 250px" width="720" height="900" loading="lazy" alt="Peter Patience, the cherub who teaches Patience, riding his white winged horse through pink clouds and holding his olive branch" /><span>Virtue · Patience</span><b>Peter Patience</b></div>
-      <div class="cast-card"><img class="cast-photo" src="assets/chloe-charity-portrait.webp" srcset="assets/chloe-charity-portrait-480.webp 480w, assets/chloe-charity-portrait.webp 720w, assets/chloe-charity-portrait-1080.webp 1080w" sizes="(max-width: 600px) 45vw, 250px" width="720" height="900" loading="lazy" alt="Chloe Charity, the cherub who teaches Charity, riding her unicorn with a rainbow mane and holding up her golden Inspirit coin" /><span>Virtue · Charity</span><b>Chloe Charity</b></div>
-      <div class="cast-card"><img class="cast-photo" src="assets/laja-love-portrait.webp" srcset="assets/laja-love-portrait-480.webp 480w, assets/laja-love-portrait.webp 720w, assets/laja-love-portrait-1080.webp 1080w" sizes="(max-width: 600px) 45vw, 250px" width="720" height="900" loading="lazy" alt="Laja Love, the cherub who teaches Love, riding her sparkling blue dolphin through rose-pink clouds, a crown of roses in her hair" /><span>Virtue · Love</span><b>Laja Love</b></div>
+      <div class="cast-card"><img class="cast-photo" src="assets/jesse-justice-portrait-full.webp" srcset="assets/jesse-justice-portrait-full-480.webp 480w, assets/jesse-justice-portrait-full.webp 720w" sizes="(max-width: 600px) 45vw, 250px" width="720" height="960" loading="lazy" alt="Jesse Justice, the cherub who teaches Justice, riding in his golden chariot drawn by golden horses, his star shining above" /><span>Virtue · Justice</span><b>Jesse Justice</b></div>
+      <div class="cast-card"><img class="cast-photo" src="assets/thomas-truth-portrait-full.webp" srcset="assets/thomas-truth-portrait-full-480.webp 480w, assets/thomas-truth-portrait-full.webp 720w" sizes="(max-width: 600px) 45vw, 250px" width="720" height="960" loading="lazy" alt="Thomas Truth, the cherub who teaches Truth, riding his skateboard through a flower meadow as his white dove flies beside him" /><span>Virtue · Truth</span><b>Thomas Truth</b></div>
+      <div class="cast-card"><img class="cast-photo" src="assets/hannah-hope-portrait-full.webp" srcset="assets/hannah-hope-portrait-full-480.webp 480w, assets/hannah-hope-portrait-full.webp 720w" sizes="(max-width: 600px) 45vw, 250px" width="720" height="960" loading="lazy" alt="Hannah Hope, the cherub who teaches Hope, hugging an orange kitten in a sunny meadow, her gold-maned lion resting beside her and a butterfly overhead" /><span>Virtue · Hope</span><b>Hannah Hope</b></div>
+      <div class="cast-card"><img class="cast-photo" src="assets/francesca-faith-portrait-full.webp" srcset="assets/francesca-faith-portrait-full-480.webp 480w, assets/francesca-faith-portrait-full.webp 720w" sizes="(max-width: 600px) 45vw, 250px" width="720" height="960" loading="lazy" alt="Francesca Faith, the cherub who teaches Faith, riding her blue seahorse through golden clouds with her golden fish swimming above" /><span>Virtue · Faith</span><b>Francesca Faith</b></div>
+      <div class="cast-card"><img class="cast-photo" src="assets/peter-patience-portrait-full.webp" srcset="assets/peter-patience-portrait-full-480.webp 480w, assets/peter-patience-portrait-full.webp 720w" sizes="(max-width: 600px) 45vw, 250px" width="720" height="960" loading="lazy" alt="Peter Patience, the cherub who teaches Patience, riding his white winged horse through pink clouds and holding his olive branch" /><span>Virtue · Patience</span><b>Peter Patience</b></div>
+      <div class="cast-card"><img class="cast-photo" src="assets/chloe-charity-portrait-full.webp" srcset="assets/chloe-charity-portrait-full-480.webp 480w, assets/chloe-charity-portrait-full.webp 720w" sizes="(max-width: 600px) 45vw, 250px" width="720" height="960" loading="lazy" alt="Chloe Charity, the cherub who teaches Charity, riding her unicorn with its rainbow mane and tail, holding up her golden Inspirit coin" /><span>Virtue · Charity</span><b>Chloe Charity</b></div>
+      <div class="cast-card"><img class="cast-photo" src="assets/laja-love-portrait-full.webp" srcset="assets/laja-love-portrait-full-480.webp 480w, assets/laja-love-portrait-full.webp 720w" sizes="(max-width: 600px) 45vw, 250px" width="720" height="960" loading="lazy" alt="Laja Love, the cherub who teaches Love, riding her sparkling blue dolphin through rose-pink clouds, roses in her hair" /><span>Virtue · Love</span><b>Laja Love</b></div>
     </div>
     <p style="color:var(--muted);margin-top:14px">Seven cherubs, seven virtues, seven first adventures — the picture books grow out of the same world as the game, so a child who has played Virtue Quest already knows every friend they meet on the page.</p>
     <h2 class="subh">“Angel Day” — the theme song</h2>
@@ -691,13 +691,13 @@
 
   // cherubs
   var cherubs = [
-    {name:'Jesse', virtue:'Justice', line:'“I help make things fair!”', img:'jesse-justice', alt:'Jesse Justice, the cherub who teaches Justice, sitting in his golden chariot and holding his glowing star'},
+    {name:'Jesse', virtue:'Justice', line:'“I help make things fair!”', img:'jesse-justice', alt:'Jesse Justice, the cherub who teaches Justice, riding in his golden chariot drawn by golden horses, his star shining above'},
     {name:'Thomas', virtue:'Truth', line:'“Telling the truth sets us free!”', img:'thomas-truth', alt:'Thomas Truth, the cherub who teaches Truth, riding his skateboard through a flower meadow as his white dove flies beside him'},
     {name:'Hannah', virtue:'Hope', line:'“I help you hold on to hope!”', img:'hannah-hope', alt:'Hannah Hope, the cherub who teaches Hope, hugging an orange kitten in a sunny meadow, her gold-maned lion resting beside her and a butterfly overhead'},
     {name:'Francesca', virtue:'Faith', line:'“I help you keep your faith!”', img:'francesca-faith', alt:'Francesca Faith, the cherub who teaches Faith, riding her blue seahorse through golden clouds with her golden fish swimming above'},
     {name:'Peter', virtue:'Patience', line:'“I help you wait. Good things take time!”', img:'peter-patience', alt:'Peter Patience, the cherub who teaches Patience, riding his white winged horse through pink clouds and holding his olive branch'},
-    {name:'Chloe', virtue:'Charity', line:'“Sharing a smile is my favorite gift!”', img:'chloe-charity', alt:'Chloe Charity, the cherub who teaches Charity, riding her unicorn with a rainbow mane and holding up her golden Inspirit coin'},
-    {name:'Laja', virtue:'Love', line:'Love first, love always — the heart of Inspirit.', img:'laja-love', alt:'Laja Love, the cherub who teaches Love, riding her sparkling blue dolphin through rose-pink clouds, a crown of roses in her hair'}
+    {name:'Chloe', virtue:'Charity', line:'“Sharing a smile is my favorite gift!”', img:'chloe-charity', alt:'Chloe Charity, the cherub who teaches Charity, riding her unicorn with its rainbow mane and tail, holding up her golden Inspirit coin'},
+    {name:'Laja', virtue:'Love', line:'Love first, love always — the heart of Inspirit.', img:'laja-love', alt:'Laja Love, the cherub who teaches Love, riding her sparkling blue dolphin through rose-pink clouds, roses in her hair'}
   ];
   var wrap = document.getElementById('cherubs');
   var detail = document.getElementById('cherubDetail');
@@ -706,7 +706,7 @@
     var c = cherubs[i];
     var text = '<div><div class="virtue">Virtue · ' + c.virtue + '</div><div class="name">' + c.name + '</div><p>' + c.line + '</p></div>';
     detail.classList.add('with-photo');
-    detail.innerHTML = '<img class="detail-photo" src="assets/' + c.img + '-portrait.webp" srcset="assets/' + c.img + '-portrait-480.webp 480w, assets/' + c.img + '-portrait.webp 720w, assets/' + c.img + '-portrait-1080.webp 1080w" sizes="(max-width: 560px) 112px, 148px" width="720" height="900" alt="' + c.alt + '" />' + text;
+    detail.innerHTML = '<img class="detail-photo" src="assets/' + c.img + '-portrait-full.webp" srcset="assets/' + c.img + '-portrait-full-480.webp 480w, assets/' + c.img + '-portrait-full.webp 720w" sizes="(max-width: 560px) 112px, 148px" width="720" height="960" alt="' + c.alt + '" />' + text;
   }
   cherubs.forEach(function(c, i){
     var b = document.createElement('button');
