@@ -980,12 +980,9 @@
       <div class="hero-ctas" aria-label="Start here">
         <button class="btn gold" type="button" data-embed-target="home-game">▶ Play Free Virtue Quest</button>
         <button class="btn" type="button" data-embed-target="home-video">▶ Watch “Angel Day”</button>
-        <button class="btn" type="button" id="header-audio-btn" aria-expanded="false" aria-controls="header-player">♪ Tap to play “Angel Day”</button>
       </div>
-      <div class="header-player" id="header-player" hidden>
-        <div class="embed-frame video">
-          <iframe title="Angel Day — Inspirit Theme Song" data-src="https://www.youtube-nocookie.com/embed/MkytNU5FYeU?rel=0&amp;autoplay=1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" loading="lazy"></iframe>
-        </div>
+      <div class="header-audio" aria-hidden="true" style="position:absolute;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none">
+        <iframe id="header-audio-frame" title="Angel Day audio" width="1" height="1" allow="autoplay; encrypted-media" referrerpolicy="strict-origin-when-cross-origin"></iframe>
       </div>
       <div class="hero-gold-line" aria-hidden="true"></div>
     </div>
@@ -1772,24 +1769,27 @@
 </script>
 
 <script>
+/* Angel Day audio on open (Carrie Dec 13, 2026): no header play button.
+   Browsers block sound autoplay, so it starts muted on load and unmutes
+   on the visitor's first tap/click/key anywhere on the page. */
 (function(){
-  var btn = document.getElementById('header-audio-btn');
-  var player = document.getElementById('header-player');
-  if(!btn || !player) return;
-  btn.addEventListener('click', function(){
-    var frame = player.querySelector('iframe');
-    if(player.hidden){
-      player.hidden = false;
-      if(frame && !frame.getAttribute('src')) frame.setAttribute('src', frame.getAttribute('data-src'));
-      btn.textContent = '⏸ Stop “Angel Day”';
-      btn.setAttribute('aria-expanded','true');
-      player.scrollIntoView({behavior:'smooth', block:'center'});
-    } else {
-      player.hidden = true;
-      if(frame) frame.removeAttribute('src');
-      btn.textContent = '♪ Tap to play “Angel Day”';
-      btn.setAttribute('aria-expanded','false');
-    }
+  var frame = document.getElementById('header-audio-frame');
+  if(!frame) return;
+  var unmuted = false;
+  function cmd(func, args){
+    if(frame.contentWindow) frame.contentWindow.postMessage(JSON.stringify({event:'command', func:func, args:args||[]}), '*');
+  }
+  frame.src = 'https://www.youtube-nocookie.com/embed/MkytNU5FYeU?rel=0&autoplay=1&mute=1&loop=1&playlist=MkytNU5FYeU&enablejsapi=1&playsinline=1&controls=0';
+  function unmute(){
+    if(unmuted) return; unmuted = true;
+    cmd('unMute'); cmd('setVolume', [100]); cmd('playVideo');
+  }
+  ['pointerdown','touchstart','keydown'].forEach(function(ev){
+    document.addEventListener(ev, unmute, {once:true, passive:true});
+  });
+  /* Avoid double audio when the visitor starts the game or the video. */
+  document.querySelectorAll('[data-embed-target]').forEach(function(btn){
+    btn.addEventListener('click', function(){ cmd('pauseVideo'); });
   });
 })();
 </script>
