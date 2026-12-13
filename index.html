@@ -690,6 +690,20 @@
     @media (max-width:720px){
       .hero-cloud-extension{width:185%;height:96px;background-position:58% top}
     }
+
+    /* Vertical: clouds + logo + gates + Welcome all on screen (Carrie Dec 13, 2026) */
+    @media (max-width:720px){
+      .hero{min-height:min(100svh,780px)}
+      .hero-image-frame{width:150%;top:64px;transform:translateX(-63%)}
+      .hero-cloud-extension{width:150%;height:64px;left:50%;transform:translateX(-63%) scaleY(-1);background-position:center top}
+      .hero-overlay{padding:14px 14px 18px}
+      .hero-welcome{font-size:clamp(1.55rem,8vw,2.1rem)!important;margin:0 auto 4px!important}
+      .hero-logo{width:clamp(165px,48vw,215px)}
+      .hero p.mission-statement{font-size:1rem;line-height:1.35;padding:11px 14px;margin-top:8px}
+      .hero-ctas{margin:10px auto 2px;gap:8px}
+      .hero-ctas .btn{font-size:.92rem;padding:10px 16px}
+      .hero-gold-line{margin-top:12px}
+    }
 </style>
 </head>
 <body>
