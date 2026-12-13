@@ -8,8 +8,8 @@
 <meta name="robots" content="index, follow" />
 <meta name="theme-color" content="#141836" />
 <meta name="keywords" content="Christian kids animation, virtue games for children, angel books for kids, Catholic children's books, Inspirit Cherubs in Training, Chronicles of Uriel, Heaven's Angels, Carrie Magalski, guardian angels, homeschool virtues" />
-<meta property="og:image:alt" content="Heaven's Angels book cover — artwork by Dona Gelsinger" />
-<meta name="twitter:image:alt" content="Heaven's Angels book cover — artwork by Dona Gelsinger" />
+<meta property="og:image:alt" content="Inspirit Media logo — gold fleur-de-lis with white wings" />
+<meta name="twitter:image:alt" content="Inspirit Media logo — gold fleur-de-lis with white wings" />
 <link rel="icon" type="image/webp" href="assets/inspirit-media-logo.webp" />
 <title>Inspirit Media — Inspirit: Cherubs in Training, Inspirit: Chronicles of Uriel & Heaven's Angels</title>
 <meta name="description" content="Inspirit Media produces inspirational content that inspires, encourages, and instills values and virtues in families around the world — home of Inspirit: Cherubs in Training for young children, Inspirit: Chronicles of Uriel for older readers, and Heaven's Angels by Carrie Magalski." />
@@ -19,11 +19,14 @@
 <meta property="og:title" content="Inspirit Media — Inspirit: Cherubs in Training, Inspirit: Chronicles of Uriel & Heaven's Angels" />
 <meta property="og:description" content="Inspirit Media produces inspirational content that inspires, encourages, and instills values and virtues in families around the world — home of Inspirit: Cherubs in Training for young children, Inspirit: Chronicles of Uriel for older readers, and Heaven's Angels by Carrie Magalski." />
 <meta property="og:url" content="https://inspiritmedia.net/" />
-<meta property="og:image" content="https://inspiritmedia.net/assets/heavens-angels-cover.webp" />
+<meta property="og:image" content="https://inspiritmedia.net/assets/inspirit-media-logo.webp" />
+<meta property="og:image:type" content="image/webp" />
+<meta property="og:image:width" content="960" />
+<meta property="og:image:height" content="826" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Inspirit Media — Inspirit: Cherubs in Training, Inspirit: Chronicles of Uriel & Heaven's Angels" />
 <meta name="twitter:description" content="Inspirit Media produces inspirational content that inspires, encourages, and instills values and virtues in families around the world — home of Inspirit: Cherubs in Training for young children, Inspirit: Chronicles of Uriel for older readers, and Heaven's Angels by Carrie Magalski." />
-<meta name="twitter:image" content="https://inspiritmedia.net/assets/heavens-angels-cover.webp" />
+<meta name="twitter:image" content="https://inspiritmedia.net/assets/inspirit-media-logo.webp" />
 <script type="application/ld+json">
 [
 {"@context":"https://schema.org","@type":"Organization","name":"Inspirit Media","url":"https://inspiritmedia.net/","description":"Inspirit Media produces inspirational content that inspires, encourages, and instills values and virtues in families around the world. It is the home of Inspirit: Cherubs in Training for young children, Inspirit: Chronicles of Uriel for older readers, and Heaven's Angels by Carrie Magalski.","founder":{"@type":"Person","name":"Carrie Magalski","url":"https://inspiritmedia.net/#author"}},
@@ -1573,7 +1576,7 @@
     </div>
     <h3 class="subh">Send it in — and it may be published in a book</h3>
     <div class="verdict">
-      <div class="card"><h3>1 · Parents send</h3><p>A parent or legal guardian completes the submission form below and attaches the story or artwork file to the email it prepares.</p></div>
+      <div class="card"><h3>1 · Parents send</h3><p>A parent or legal guardian completes the submission form below and uploads the story or artwork file right in the form.</p></div>
       <div class="card"><h3>2 · Carrie reviews</h3><p>Carrie Magalski personally reviews every submission. Approved creations may be featured here on Inspirit Media, credited with the child's first name and age only.</p></div>
       <div class="card"><h3>3 · Published through Inspirit Press</h3><p>Selected stories and artwork may be gathered into a printed Inspirit: For the Kids, by the Kids book through Inspirit Press — a keepsake your family can hold.</p></div>
     </div>
@@ -1581,27 +1584,31 @@
       <h3>For parents: buying the book</h3>
       <p>If your child's creation is selected for the printed book, parents, grandparents, and family will be able to buy copies right here on inspiritmedia.net to share and keep — and we'll email you first so you never miss it. Tick the interest box in the form below and we'll let you know when the book is ready. Submission is always free, and buying is always your choice.</p>
       <p><a class="btn gold" href="#kids-form" onclick="document.getElementById('kids-form').scrollIntoView({behavior:'smooth',block:'start'});return false;">Upload your child's creation →</a></p>
-      <p class="fineprint">The upload link opens the parent submission form below. Attach the artwork or story file (photo, scan, PDF, or document) to the email it prepares, then press send.</p>
+      <p class="fineprint">The upload link opens the parent submission form below. Upload the artwork or story file (photo, scan, PDF, or document, up to 10 MB) right in the form — Carrie is notified by email as soon as it is submitted.</p>
     </div>
     </div>
     <h3>Parent / guardian submission</h3>
-    <p>Complete this form and attach the artwork or story file to the email it prepares.</p>
-    <form class="kids-form" id="kids-form">
-      <label>Parent or guardian name<input name="parent" required autocomplete="name"></label>
+    <p>Complete this form and upload the artwork or story file. When you press submit, the file is sent to Inspirit Media and Carrie is notified by email right away.</p>
+    <form class="kids-form" id="kids-form" method="POST" action="https://formsubmit.co/carrie@immersionenterprises.com" enctype="multipart/form-data">
+      <input type="hidden" name="_subject" value="New Inspirit For the Kids submission — file uploaded">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://inspiritmedia.net/#kids">
+      <input type="hidden" name="_url" value="https://inspiritmedia.net/">
+      <input type="hidden" name="_autoresponse" value="Thank you for submitting to Inspirit: For the Kids, by the Kids. Carrie Magalski personally reviews every submission. Nothing is published automatically, and only your child's first name and age may be published if the creation is selected.">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <label>Parent or guardian name<input name="parent_guardian_name" required autocomplete="name"></label>
       <label>Parent or guardian email<input name="email" type="email" required autocomplete="email"></label>
-      <label>Child's first name only<input name="child" required maxlength="30"></label>
-      <label>Child's age<input name="age" type="number" min="3" max="17" required></label>
-      <label>Submission type<select name="type"><option>Artwork</option><option>Story</option><option>Artwork and story</option><option>Creative writing (poem, prayer, or letter)</option></select></label>
+      <label>Child's first name only<input name="child_first_name_only" required maxlength="30"></label>
+      <label>Child's age<input name="child_age" type="number" min="3" max="17" required></label>
+      <label>Submission type<select name="submission_type"><option>Artwork</option><option>Story</option><option>Artwork and story</option><option>Creative writing (poem, prayer, or letter)</option></select></label>
       <label>Title<input name="title" required maxlength="100"></label>
-      <label>If selected for the printed book<select name="interest"><option>Feature on the website</option><option>Consider for the printed book</option><option>Consider for the printed book — and email me so I can buy copies</option></select></label>
-      <label>About the creation<textarea name="about" rows="4" maxlength="1000"></textarea></label>
-      <label class="kids-consent"><input name="consent" type="checkbox" required><span>I am the child's parent or legal guardian. I give Inspirit Media permission to review this submission and, if Carrie approves it, to feature it on Inspirit Media and consider it for printing through Inspirit Press. I understand only the child's first name and age may be published.</span></label>
-      <button class="btn gold" type="submit">Prepare submission email</button>
-      <p class="fineprint">Attach the artwork or story file to the email before sending. Submission does not guarantee publication or printing.</p>
+      <label>If selected for the printed book<select name="book_interest"><option>Feature on the website</option><option>Consider for the printed book</option><option>Consider for the printed book — and email me so I can buy copies</option></select></label>
+      <label>About the creation<textarea name="about_the_creation" rows="4" maxlength="1000"></textarea></label>
+      <label>Upload the artwork or story file (photo, scan, PDF, or document — up to 10 MB)<input name="attachment" type="file" required accept="image/*,.pdf,.doc,.docx,.txt,.rtf"></label>
+      <label class="kids-consent"><input name="parent_guardian_consent" type="checkbox" value="Yes — permission given as stated on the website" required><span>I am the child's parent or legal guardian. I give Inspirit Media permission to review this submission and, if Carrie approves it, to feature it on Inspirit Media and consider it for printing through Inspirit Press. I understand only the child's first name and age may be published.</span></label>
+      <button class="btn gold" type="submit">Submit creation &amp; upload file</button>
+      <p class="fineprint">Carrie is notified by email as soon as your submission and file arrive. Submission does not guarantee publication or printing. Trouble uploading? Email the file to <a href="mailto:carrie@immersionenterprises.com">carrie@immersionenterprises.com</a>.</p>
     </form>
-    <script>
-    document.getElementById('kids-form').addEventListener('submit',function(e){e.preventDefault();var f=new FormData(e.target);var body=['Parent/guardian: '+f.get('parent'),'Parent/guardian email: '+f.get('email'),'Child first name only: '+f.get('child'),'Age: '+f.get('age'),'Type: '+f.get('type'),'Title: '+f.get('title'),'Book interest: '+f.get('interest'),'About: '+f.get('about'),'','Parent/guardian consent: Yes — I give permission as stated on the Inspirit Media website.','Please attach the artwork/story file to this email.'].join('\n');location.href='mailto:carrie@immersionenterprises.com?subject='+encodeURIComponent('Inspirit For the Kids submission: '+f.get('title'))+'&body='+encodeURIComponent(body);});
-    </script>
   </section>
 
   <section class="panel faq" id="panel-faq" role="tabpanel" aria-labelledby="tab-faq">
