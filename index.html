@@ -704,13 +704,32 @@
       .hero-ctas .btn{font-size:.92rem;padding:10px 16px}
       .hero-gold-line{margin-top:12px}
     }
+
+    /* Gates deeper + right for depth, clear of logo (Carrie Dec 13, 2026).
+       A second copy of the same image, clipped to the gate only and
+       deepened (richer gold, stronger contrast), sits exactly over the
+       gate in the frame — same geometry, so it aligns at every size.
+       No extra light added; the image's own light still moves. */
+    .hero img.hero-gate-deep{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+      object-fit:cover!important;object-position:center!important;pointer-events:none;z-index:1;
+      clip-path:ellipse(10.5% 19% at 78.5% 33%);
+      -webkit-mask-image:radial-gradient(ellipse 11% 20% at 78.5% 33%,#000 58%,rgba(0,0,0,.55) 78%,transparent 96%);
+      mask-image:radial-gradient(ellipse 11% 20% at 78.5% 33%,#000 58%,rgba(0,0,0,.55) 78%,transparent 96%);
+      filter:saturate(1.75) contrast(1.28) brightness(.8) hue-rotate(-7deg)}
+    @media (max-width:720px){
+      /* Shift the whole scene right so the gate clears the logo wing,
+         and nudge Welcome/logo left — depth between logo and gate. */
+      .hero-image-frame{transform:translateX(-58%)}
+      .hero-cloud-extension{transform:translateX(-58%) scaleY(-1)}
+      .hero-welcome,.hero h1{transform:translateX(-2.5vw)!important}
+    }
 </style>
 </head>
 <body>
 
 <header class="hero">
   <div class="hero-cloud-extension" aria-hidden="true"></div>
-  <div class="hero-image-frame"><img class="hero-img" src="assets/hero-realm.webp" alt="A golden path through heavenly clouds leading to a golden gate crowned with a fleur-de-lis — the realm of Inspirit" /><span class="image-light" aria-hidden="true"></span></div>
+  <div class="hero-image-frame"><img class="hero-img" src="assets/hero-realm.webp" alt="A golden path through heavenly clouds leading to a golden gate crowned with a fleur-de-lis — the realm of Inspirit" /><img class="hero-gate-deep" src="assets/hero-realm.webp" alt="" aria-hidden="true" /><span class="image-light" aria-hidden="true"></span></div>
   <div class="hero-overlay">
     <div class="hero-inner">
       <p class="hero-welcome">Welcome to Inspirit</p>
