@@ -557,6 +557,14 @@
   
     /* Welcome above logo (Carrie Dec 13, 2026) */
     .hero-welcome{font-family:"Cinzel Decorative",serif;font-weight:700;font-size:clamp(1.5rem,5vw,2.4rem);letter-spacing:.04em;color:#ffe9a8;text-align:center;margin:6px auto 14px;text-shadow:0 2px 18px rgba(0,0,0,.55),0 0 26px rgba(255,220,130,.65)}
+  
+    /* Logo fully transparent — no square behind it (Carrie Dec 13, 2026) */
+    .hero h1,.hero-logo-wrap,.hero-logo{background:transparent!important;border:0!important;box-shadow:none!important;outline:0!important}
+    .hero-logo-shine{display:none!important}
+    .hero-logo.logo-center,.hero-logo.logo-wing3d{filter:none!important}
+    @keyframes logo-illuminate{0%,100%{filter:brightness(1.02)}50%{filter:brightness(1.18)}}
+    @keyframes logo-wing-flap-l{0%,100%{transform:rotateY(0deg) rotateZ(0deg);filter:brightness(1)}50%{transform:rotateY(24deg) rotateZ(-2.5deg);filter:brightness(1.12)}}
+    @keyframes logo-wing-flap-r{0%,100%{transform:rotateY(0deg) rotateZ(0deg);filter:brightness(1)}50%{transform:rotateY(-24deg) rotateZ(2.5deg);filter:brightness(1.12)}}
   </style>
 </head>
 <body>
@@ -567,7 +575,7 @@
   <div class="hero-overlay">
     <div class="hero-inner">
       <p class="hero-welcome">Welcome to Inspirit</p>
-      <h1><span class="hero-logo-wrap"><img class="hero-logo logo-center" src="assets/inspirit-media-logo.webp" width="960" height="826" fetchpriority="high" alt="Inspirit Media — gold fleur-de-lis with sweeping gold and ivory wings in an ornate baroque frame, above a gold ribbon" /><img class="hero-logo logo-wing3d left" src="assets/inspirit-media-logo.webp" width="960" height="826" alt="" aria-hidden="true" /><img class="hero-logo logo-wing3d right" src="assets/inspirit-media-logo.webp" width="960" height="826" alt="" aria-hidden="true" /><span class="hero-logo-shine" aria-hidden="true"></span></span></h1>
+      <h1><span class="hero-logo-wrap"><img class="hero-logo logo-center" src="assets/inspirit-media-logo.webp" width="960" height="826" fetchpriority="high" alt="Inspirit Media — gold fleur-de-lis with sweeping gold and ivory wings in an ornate baroque frame, above a gold ribbon" /><img class="hero-logo logo-wing3d left" src="assets/inspirit-media-logo.webp" width="960" height="826" alt="" aria-hidden="true" /><img class="hero-logo logo-wing3d right" src="assets/inspirit-media-logo.webp" width="960" height="826" alt="" aria-hidden="true" /></span></h1>
       <p class="mission-statement">Inspirit Media produces inspirational content that inspires, encourages, and instills values and virtues for families around the world — a compass to help live a spiritual life in a materialistic world. If you can change the life of one child, you can change the world.</p>
       <div class="addr-row">
         <span class="addr"><span class="dim">Inspirit: Cherubs in Training · Inspirit: Chronicles of Uriel · Heaven's Angels</span></span>
