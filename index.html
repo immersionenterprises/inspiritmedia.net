@@ -1578,6 +1578,36 @@
       <div class="card"><h3>Parent or guardian sends it</h3><p>A parent or legal guardian must submit and give permission. Please use the child's first name only — no last names, addresses, schools, or photos of children.</p></div>
       <div class="card"><h3>Carrie approves every piece</h3><p>Nothing is published automatically. Carrie Magalski reviews and approves each submission before it appears or is considered for Inspirit Press printing.</p></div>
     </div>
+    <div data-kids-publish="profiles-create-publish-buy">
+    <h3 class="subh">Start with a cherub profile</h3>
+    <p class="lede">Choose a cherub, learn their virtue, and create your own story, artwork, or creative writing inspired by them.</p>
+    <div class="cherub-strip">
+      <div class="cherub-mini"><img src="assets/jesse-justice-portrait-full-480.webp" alt="Jesse Justice" loading="lazy" /><b>Jesse</b><span>Justice · Star</span></div>
+      <div class="cherub-mini"><img src="assets/thomas-truth-portrait-full-480.webp" alt="Thomas Truth" loading="lazy" /><b>Thomas</b><span>Truth · Dove</span></div>
+      <div class="cherub-mini"><img src="assets/hannah-hope-portrait-full-480.webp" alt="Hannah Hope" loading="lazy" /><b>Hannah</b><span>Hope · Butterfly</span></div>
+      <div class="cherub-mini"><img src="assets/francesca-faith-portrait-full-480.webp" alt="Francesca Faith" loading="lazy" /><b>Francesca</b><span>Faith · Golden Fish</span></div>
+      <div class="cherub-mini"><img src="assets/peter-patience-portrait-full-480.webp" alt="Peter Patience" loading="lazy" /><b>Peter</b><span>Patience · Olive Branch</span></div>
+      <div class="cherub-mini"><img src="assets/chloe-charity-portrait-full-480.webp" alt="Chloe Charity" loading="lazy" /><b>Chloe</b><span>Charity · Inspirit Coin</span></div>
+      <div class="cherub-mini"><img src="assets/laja-love-portrait-full-480.webp" alt="Laja Love" loading="lazy" /><b>Laja</b><span>Love · Rose</span></div>
+    </div>
+    <div class="verdict">
+      <div class="card"><h3>Create a story</h3><p>Write what happens when your cherub helps a child practice their virtue. A few sentences is plenty for little ones — older children may send a full short story.</p></div>
+      <div class="card"><h3>Create art</h3><p>Draw or paint your cherub, their symbol, their companion, or the golden world of Inspirit. Photograph or scan the artwork in bright, even light.</p></div>
+      <div class="card"><h3>Creative writing</h3><p>Poems, prayers, letters to a guardian angel, and virtue reflections are welcome too — in the child's own words, with a parent's help typing if needed.</p></div>
+    </div>
+    <h3 class="subh">Send it in — and it may be published in a book</h3>
+    <div class="verdict">
+      <div class="card"><h3>1 · Parents send</h3><p>A parent or legal guardian completes the submission form below and attaches the story or artwork file to the email it prepares.</p></div>
+      <div class="card"><h3>2 · Carrie reviews</h3><p>Carrie Magalski personally reviews every submission. Approved creations may be featured here on Inspirit Media, credited with the child's first name and age only.</p></div>
+      <div class="card"><h3>3 · Published through Inspirit Press</h3><p>Selected stories and artwork may be gathered into a printed Inspirit: For the Kids, by the Kids book through Inspirit Press — a keepsake your family can hold.</p></div>
+    </div>
+    <div class="card" style="margin:18px 0">
+      <h3>For parents: buying the book</h3>
+      <p>If your child's creation is selected for the printed book, parents, grandparents, and family will be able to buy copies right here on inspiritmedia.net to share and keep — and we'll email you first so you never miss it. Tick the interest box in the form below and we'll let you know when the book is ready. Submission is always free, and buying is always your choice.</p>
+      <p><a class="btn gold" href="#kids-form" onclick="document.getElementById('kids-form').scrollIntoView({behavior:'smooth',block:'start'});return false;">Upload your child's creation →</a></p>
+      <p class="fineprint">The upload link opens the parent submission form below. Attach the artwork or story file (photo, scan, PDF, or document) to the email it prepares, then press send.</p>
+    </div>
+    </div>
     <h3>Parent / guardian submission</h3>
     <p>Complete this form and attach the artwork or story file to the email it prepares.</p>
     <form class="kids-form" id="kids-form">
@@ -1585,15 +1615,16 @@
       <label>Parent or guardian email<input name="email" type="email" required autocomplete="email"></label>
       <label>Child's first name only<input name="child" required maxlength="30"></label>
       <label>Child's age<input name="age" type="number" min="3" max="17" required></label>
-      <label>Submission type<select name="type"><option>Artwork</option><option>Story</option><option>Artwork and story</option></select></label>
+      <label>Submission type<select name="type"><option>Artwork</option><option>Story</option><option>Artwork and story</option><option>Creative writing (poem, prayer, or letter)</option></select></label>
       <label>Title<input name="title" required maxlength="100"></label>
+      <label>If selected for the printed book<select name="interest"><option>Feature on the website</option><option>Consider for the printed book</option><option>Consider for the printed book — and email me so I can buy copies</option></select></label>
       <label>About the creation<textarea name="about" rows="4" maxlength="1000"></textarea></label>
       <label class="kids-consent"><input name="consent" type="checkbox" required><span>I am the child's parent or legal guardian. I give Inspirit Media permission to review this submission and, if Carrie approves it, to feature it on Inspirit Media and consider it for printing through Inspirit Press. I understand only the child's first name and age may be published.</span></label>
       <button class="btn gold" type="submit">Prepare submission email</button>
       <p class="fineprint">Attach the artwork or story file to the email before sending. Submission does not guarantee publication or printing.</p>
     </form>
     <script>
-    document.getElementById('kids-form').addEventListener('submit',function(e){e.preventDefault();var f=new FormData(e.target);var body=['Parent/guardian: '+f.get('parent'),'Parent/guardian email: '+f.get('email'),'Child first name only: '+f.get('child'),'Age: '+f.get('age'),'Type: '+f.get('type'),'Title: '+f.get('title'),'About: '+f.get('about'),'','Parent/guardian consent: Yes — I give permission as stated on the Inspirit Media website.','Please attach the artwork/story file to this email.'].join('\n');location.href='mailto:carrie@immersionenterprises.com?subject='+encodeURIComponent('Inspirit For the Kids submission: '+f.get('title'))+'&body='+encodeURIComponent(body);});
+    document.getElementById('kids-form').addEventListener('submit',function(e){e.preventDefault();var f=new FormData(e.target);var body=['Parent/guardian: '+f.get('parent'),'Parent/guardian email: '+f.get('email'),'Child first name only: '+f.get('child'),'Age: '+f.get('age'),'Type: '+f.get('type'),'Title: '+f.get('title'),'Book interest: '+f.get('interest'),'About: '+f.get('about'),'','Parent/guardian consent: Yes — I give permission as stated on the Inspirit Media website.','Please attach the artwork/story file to this email.'].join('\n');location.href='mailto:carrie@immersionenterprises.com?subject='+encodeURIComponent('Inspirit For the Kids submission: '+f.get('title'))+'&body='+encodeURIComponent(body);});
     </script>
   </section>
 
