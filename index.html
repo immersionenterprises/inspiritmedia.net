@@ -358,17 +358,18 @@
   @keyframes logo-shine{0%{background-position:115% 0;opacity:0}18%{opacity:1}55%{background-position:-25% 0;opacity:1}72%,100%{background-position:-25% 0;opacity:0}}
 
   /* ---------- Sunlight of Christ breathing life (Dec 13, 2026) ---------- */
-  .hero-light{position:absolute;inset:-12% -10% 0;pointer-events:none;mix-blend-mode:screen;transform-origin:50% 0;animation:light-breathe 7s ease-in-out infinite}
+  .hero-light{position:absolute;inset:-12% -10% 0;pointer-events:none;mix-blend-mode:screen;transform-origin:50% 0;animation:light-breathe 7s ease-in-out infinite;animation-iteration-count:infinite}
   .hero-light::before{content:"";position:absolute;inset:0;background:
     radial-gradient(ellipse 62% 46% at 50% -6%,rgba(255,252,230,.98),rgba(255,238,175,.62) 34%,rgba(255,220,130,.22) 58%,transparent 78%),
     conic-gradient(from 180deg at 50% -8%,transparent 0deg,rgba(255,244,190,.34) 7deg,transparent 14deg,rgba(255,250,215,.5) 22deg,transparent 30deg,rgba(255,240,180,.28) 38deg,transparent 46deg,rgba(255,252,225,.55) 54deg,transparent 62deg,rgba(255,240,180,.28) 70deg,transparent 78deg,rgba(255,250,215,.5) 86deg,transparent 94deg,rgba(255,244,190,.34) 102deg,transparent 110deg,transparent 180deg);
-    -webkit-mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.82) 52%,transparent 96%);mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.82) 52%,transparent 96%);filter:blur(1.5px)}
-  .hero-light::after{content:"";position:absolute;left:50%;top:-16%;width:72vmin;height:72vmin;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,rgba(255,255,244,.95),rgba(255,236,165,.45) 38%,transparent 68%);filter:blur(10px);animation:light-glow 7s ease-in-out infinite}
+    -webkit-mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.82) 52%,transparent 96%);mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.82) 52%,transparent 96%);filter:blur(1.5px);transform-origin:50% 0;animation:light-rays-move 11s ease-in-out infinite alternate;animation-iteration-count:infinite}
+  .hero-light::after{content:"";position:absolute;left:50%;top:-16%;width:72vmin;height:72vmin;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,rgba(255,255,244,.95),rgba(255,236,165,.45) 38%,transparent 68%);filter:blur(10px);animation:light-glow 7s ease-in-out infinite;animation-iteration-count:infinite}
   @keyframes light-breathe{0%,100%{opacity:.62;transform:scaleY(.985)}50%{opacity:1;transform:scaleY(1.035)}}
+  @keyframes light-rays-move{0%{transform:rotate(-2.2deg) scale(1.02);opacity:.72}50%{transform:rotate(0deg) scale(1.07);opacity:1}100%{transform:rotate(2.2deg) scale(1.02);opacity:.78}}
   @keyframes light-glow{0%,100%{opacity:.55}50%{opacity:1}}
   .hero .mission-statement{text-shadow:0 2px 18px rgba(255,226,150,.45),0 2px 8px rgba(0,0,0,.55)}
   @media (prefers-reduced-motion: reduce){
-    .hero-light,.hero-light::after{animation:none!important}
+    .hero-light,.hero-light::before,.hero-light::after{animation:none!important}
     .cloud,.bird,.bird .wing-l,.bird .wing-r,.hero-logo-wrap,.hero-wing,.hero-logo,.hero-logo-shine{animation:none!important}
     .hero-logo-shine{display:none}
   }
