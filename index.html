@@ -565,6 +565,21 @@
     @keyframes logo-illuminate{0%,100%{filter:brightness(1.02)}50%{filter:brightness(1.18)}}
     @keyframes logo-wing-flap-l{0%,100%{transform:rotateY(0deg) rotateZ(0deg);filter:brightness(1)}50%{transform:rotateY(24deg) rotateZ(-2.5deg);filter:brightness(1.12)}}
     @keyframes logo-wing-flap-r{0%,100%{transform:rotateY(0deg) rotateZ(0deg);filter:brightness(1)}50%{transform:rotateY(-24deg) rotateZ(2.5deg);filter:brightness(1.12)}}
+  
+    /* Logo lifted off gate; gate smaller on right cloud; no light square (Carrie Dec 13, 2026) */
+    .hero{background:radial-gradient(ellipse 70% 55% at 78% 18%,rgba(255,226,150,.35),transparent 60%),linear-gradient(180deg,#16294f 0%,#2a4470 34%,#7d94bd 62%,#0a1428 100%)!important}
+    .hero img.hero-img{inset:auto!important;right:1.5%!important;top:15%!important;width:min(40vw,500px)!important;height:auto!important;object-fit:contain!important;object-position:center!important;opacity:.96;border-radius:50%;-webkit-mask-image:radial-gradient(ellipse 74% 74% at 50% 50%,#000 52%,rgba(0,0,0,.55) 68%,transparent 82%);mask-image:radial-gradient(ellipse 74% 74% at 50% 50%,#000 52%,rgba(0,0,0,.55) 68%,transparent 82%)}
+    .gate-glow{right:5%!important;top:18%!important;width:min(24vw,300px)!important;height:min(36vh,340px)!important}
+    .hero-light,.hero-logo-shine{display:none!important}
+    .hero h1{transform:translate(-7vw,-22px)}
+    .hero-welcome{transform:translate(-7vw,-10px)}
+    .hero-overlay{background:linear-gradient(180deg,rgba(10,20,40,0) 0%,rgba(10,20,40,.04) 48%,rgba(10,20,40,.62) 78%,rgba(10,20,40,.92) 100%)!important}
+    @media (max-width:720px){
+      .hero img.hero-img{right:-8%!important;top:13%!important;width:56vw!important}
+      .gate-glow{right:0!important;top:15%!important;width:38vw!important;height:260px!important}
+      .hero h1{transform:translate(-9vw,-16px)}
+      .hero-welcome{transform:translate(-9vw,-6px)}
+    }
   </style>
 </head>
 <body>
