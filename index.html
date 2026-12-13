@@ -667,6 +667,12 @@
       .hero-logo{width:clamp(190px,58vw,255px)}
       .hero-overlay{padding:22px 14px 24px}
     }
+
+    /* Vertical phone matches horizontal: lighter clouds lap bottom of logo (Carrie Dec 13, 2026) */
+    @media (max-width:720px){
+      .hero-image-frame{width:185%;top:96px}
+      .hero img.hero-img{object-position:58% center!important}
+    }
     @media (prefers-reduced-motion:reduce){
       .image-light,.image-light::after{animation-duration:14s!important}
       .hero-logo-wrap{animation-duration:12s!important}
