@@ -740,6 +740,17 @@
     @media (max-width:720px){.hero-welcome{font-size:clamp(1.25rem,6.4vw,2.1rem)!important;
       letter-spacing:.02em!important;transform:translateY(-16px)!important}}
   </style>
+<style>
+    /* Lettering logo gates no overlap (Carrie Dec 13, 2026) */
+    .hero-welcome{transform:translateY(-44px)!important;margin-bottom:30px!important}
+    @media (min-width:721px){.hero h1{transform:translate(-12vw,6px)!important}}
+    @media (max-width:720px){
+      .hero-welcome{transform:translateY(-36px)!important;margin-bottom:24px!important}
+      .hero h1{transform:translate(-4vw,6px)!important}
+      .hero-image-frame{transform:translateX(-56.5%)}
+      .hero-cloud-extension{transform:translateX(-56.5%) scaleY(-1)}
+    }
+  </style>
 </head>
 <body>
 
