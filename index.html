@@ -679,11 +679,23 @@
       .hero-logo.logo-wing3d.left,.hero-logo.logo-wing3d.right{animation-duration:7s!important}
       .hero-logo{animation:none!important}
     }
+
+    /* Extend gates image to top with clouds; Welcome inside cloud image.
+       Main image frame/aspect/position unchanged — mirrored top-cloud strip
+       fills only the space above it, seam-continuous at the image top. */
+    .hero-cloud-extension{position:absolute;top:0;left:50%;width:min(1240px,100%);height:150px;z-index:0;pointer-events:none;
+      background:url("assets/hero-realm.webp") center top/100% auto no-repeat;
+      transform:translateX(-50%) scaleY(-1)}
+    @media (min-width:721px){.hero-cloud-extension{display:none}}
+    @media (max-width:720px){
+      .hero-cloud-extension{width:185%;height:96px;background-position:58% top}
+    }
 </style>
 </head>
 <body>
 
 <header class="hero">
+  <div class="hero-cloud-extension" aria-hidden="true"></div>
   <div class="hero-image-frame"><img class="hero-img" src="assets/hero-realm.webp" alt="A golden path through heavenly clouds leading to a golden gate crowned with a fleur-de-lis — the realm of Inspirit" /><span class="image-light" aria-hidden="true"></span></div>
   <div class="hero-overlay">
     <div class="hero-inner">
