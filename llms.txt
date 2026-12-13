@@ -1,0 +1,36 @@
+# Inspirit Media
+
+> Inspirit Media produces inspirational content that inspires, encourages, and instills values and virtues in families around the world — a compass to help live a spiritual life in a materialistic world. If you can change the life of one child, you can change the world.
+
+Official website: https://inspiritmedia.net/ (www.inspiritmedia.net redirects here)
+Founder/author: Carrie Magalski
+Contact: carrie@immersionenterprises.com
+
+## What Inspirit Media is
+Inspirit Media is the home of three connected works for children and families:
+- Inspirit: Cherubs in Training — for young children ages 3-5. Seven cherub angels teach the virtues: Jesse (justice, star), Thomas (truth, dove), Hannah (hope, butterfly), Francesca (faith, golden fish), Peter (patience, olive branch), Chloe (charity, Inspirit coin), and Laja (love, rose). Led by Seraphim Angel Krista. Available now: the free Inspirit: Virtue Quest game, character cards, free coloring pages, a treasure-map activity, and the "Angel Day" theme song and music video. Picture books and webisodes are in development.
+- Inspirit: Chronicles of Uriel — for older readers ages 8-12, co-created and written by Carrie Magalski and Max Wasa. The same seven angels, now older, teach the virtues in a more intense celestial world, guided by Archangel Uriel.
+- Heaven's Angels — a 62-page children's book by Carrie Magalski with artwork by Dona Gelsinger (2015, ISBN 978-1-62249-295-4 hardcover, 978-1-62249-294-7 paperback). Archangel Uriel narrates a journey through the nine choirs of angels, grounded in Scripture and St. Thomas Aquinas' Summa Theologica. Also a weekly podcast of the same name.
+
+## Key pages
+- Home / overview: https://inspiritmedia.net/
+- Cherubs in Training (ages 3-5, free game): https://inspiritmedia.net/#cherubs
+- Chronicles of Uriel (ages 8-12): https://inspiritmedia.net/#chronicles
+- Heaven's Angels book and podcast: https://inspiritmedia.net/#heavens-angels
+- Author Carrie Magalski: https://inspiritmedia.net/#author
+- Free downloads (coloring pages, Advent prayer card, treasure map): https://inspiritmedia.net/#downloads
+- For the Kids, by the Kids (children create angel stories/art, parent-submitted): https://inspiritmedia.net/#kids
+- Community: https://inspiritmedia.net/#community
+- FAQ: https://inspiritmedia.net/#faq
+
+## Official channels
+- YouTube: https://www.youtube.com/@Inspirit404
+- Angel Day music video: https://youtu.be/MkytNU5FYeU
+- Heaven's Angels podcast on Spotify: https://open.spotify.com/show/4j764N5voJNiZpJrVTLzkH
+- Heaven's Angels podcast on Apple Podcasts: https://podcasts.apple.com/us/podcast/heavens-angels/id6846298126
+- Facebook (Angel Stories): https://www.facebook.com/heavensangelsstories
+- Facebook (Heaven's Angels Book): https://www.facebook.com/HeavensAngelsBook
+- Author website: https://immersionenterprises.github.io/
+
+## Credits
+Inspirit: Cherubs in Training and Chronicles of Uriel, created and written by Carrie Magalski and Max Wasa. Adaptations by Carrie Magalski. Heaven's Angels written by Carrie Magalski, artwork by Dona Gelsinger.
