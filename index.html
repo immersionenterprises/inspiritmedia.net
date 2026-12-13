@@ -440,6 +440,86 @@
     @media (prefers-reduced-motion: reduce){
       .hero img.hero-img,.gate-glow,.gate-glow::before,.gate-glow::after{animation:none!important}
     }
+  
+    /* Header animation mobile visibility fix (Carrie Dec 13, 2026) */
+    .hero-sky{z-index:2}
+    .hero-overlay{z-index:3}
+    .cloud{filter:blur(10px);opacity:.8;will-change:transform;-webkit-animation:cloud-drift linear infinite;animation:cloud-drift linear infinite}
+    .cloud.c1{animation-duration:34s;-webkit-animation-duration:34s}
+    .cloud.c2{animation-duration:46s;-webkit-animation-duration:46s;opacity:.65}
+    .cloud.c3{animation-duration:40s;-webkit-animation-duration:40s;opacity:.75}
+    .cloud.c4{animation-duration:28s;-webkit-animation-duration:28s;opacity:.6}
+    @keyframes cloud-drift{from{transform:translate3d(0,0,0)}to{transform:translate3d(150vw,0,0)}}
+    .bird{will-change:transform;-webkit-animation:bird-fly linear infinite;animation:bird-fly linear infinite}
+    .bird.b1{animation-duration:20s;-webkit-animation-duration:20s}
+    .bird.b2{animation-duration:27s;-webkit-animation-duration:27s}
+    .bird.b3{animation-duration:32s;-webkit-animation-duration:32s}
+    .bird.b4{animation-duration:24s;-webkit-animation-duration:24s}
+    .bird .wing-l,.bird .wing-r{transform-box:fill-box;transform-origin:50% 80%;-webkit-animation:bird-flap .55s ease-in-out infinite alternate;animation:bird-flap .55s ease-in-out infinite alternate}
+    @keyframes bird-flap{from{transform:rotate(24deg)}to{transform:rotate(-28deg)}}
+    @keyframes bird-fly{0%{transform:translate3d(0,0,0)}25%{transform:translate3d(34vw,-34px,0)}50%{transform:translate3d(64vw,10px,0)}75%{transform:translate3d(94vw,-42px,0)}100%{transform:translate3d(126vw,-10px,0)}}
+    .hero-logo-wrap{z-index:1;will-change:transform;-webkit-animation:logo-float 4s ease-in-out infinite;animation:logo-float 4s ease-in-out infinite}
+    @keyframes logo-float{0%,100%{transform:translate3d(0,0,0) rotate(-.6deg)}50%{transform:translate3d(0,-18px,0) rotate(.6deg)}}
+    .hero-wing{z-index:0;top:-8%;width:74%;opacity:1;will-change:transform}
+    .hero-logo{position:relative;z-index:1;-webkit-animation:logo-illuminate 3.6s ease-in-out infinite;animation:logo-illuminate 3.6s ease-in-out infinite}
+    .hero-logo-shine{z-index:2}
+    .hero-wing.left{right:62%;-webkit-animation:wing-flap-l 1.9s ease-in-out infinite;animation:wing-flap-l 1.9s ease-in-out infinite}
+    .hero-wing.right{left:62%;-webkit-animation:wing-flap-r 1.9s ease-in-out infinite;animation:wing-flap-r 1.9s ease-in-out infinite}
+    @keyframes wing-flap-l{0%,100%{transform:rotate(7deg) translate3d(0,0,0)}50%{transform:rotate(-13deg) translate3d(0,-14px,0)}}
+    @keyframes wing-flap-r{0%,100%{transform:scaleX(-1) rotate(7deg) translate3d(0,0,0)}50%{transform:scaleX(-1) rotate(-13deg) translate3d(0,-14px,0)}}
+    @keyframes logo-illuminate{0%,100%{filter:drop-shadow(0 10px 24px rgba(0,0,0,.45)) drop-shadow(0 0 8px rgba(255,214,110,.55)) brightness(1.02)}50%{filter:drop-shadow(0 16px 30px rgba(0,0,0,.42)) drop-shadow(0 0 34px rgba(255,220,130,1)) brightness(1.22)}}
+    .hero-light{z-index:2;will-change:transform,opacity;-webkit-animation:light-breathe 5s ease-in-out infinite;animation:light-breathe 5s ease-in-out infinite}
+    @keyframes light-breathe{0%,100%{opacity:.78;transform:scaleY(.97)}50%{opacity:1;transform:scaleY(1.06)}}
+    .gate-glow{will-change:transform,opacity;-webkit-animation:gate-glow-breathe 4.5s ease-in-out infinite;animation:gate-glow-breathe 4.5s ease-in-out infinite}
+    @keyframes gate-glow-breathe{0%,100%{opacity:.72;transform:scale(.94)}50%{opacity:1;transform:scale(1.12)}}
+    .hero img.hero-img{will-change:filter;-webkit-animation:whole-image-breathe 6s ease-in-out infinite;animation:whole-image-breathe 6s ease-in-out infinite}
+    @keyframes whole-image-breathe{0%,100%{filter:brightness(.94) saturate(.98)}50%{filter:brightness(1.14) saturate(1.16)}}
+    @media (prefers-reduced-motion: reduce){
+      /* Carrie explicitly asked for the living header; keep it gentle but moving */
+      .cloud{-webkit-animation:cloud-drift 70s linear infinite!important;animation:cloud-drift 70s linear infinite!important}
+      .bird{-webkit-animation:bird-fly 48s linear infinite!important;animation:bird-fly 48s linear infinite!important}
+      .bird .wing-l,.bird .wing-r{-webkit-animation:bird-flap .9s ease-in-out infinite alternate!important;animation:bird-flap .9s ease-in-out infinite alternate!important}
+      .hero-logo-wrap{-webkit-animation:logo-float 9s ease-in-out infinite!important;animation:logo-float 9s ease-in-out infinite!important}
+      .hero-wing.left{-webkit-animation:wing-flap-l 4s ease-in-out infinite!important;animation:wing-flap-l 4s ease-in-out infinite!important}
+      .hero-wing.right{-webkit-animation:wing-flap-r 4s ease-in-out infinite!important;animation:wing-flap-r 4s ease-in-out infinite!important}
+      .hero-logo{-webkit-animation:logo-illuminate 8s ease-in-out infinite!important;animation:logo-illuminate 8s ease-in-out infinite!important}
+      .hero-logo-shine{display:block!important;-webkit-animation:logo-shine 8s ease-in-out infinite!important;animation:logo-shine 8s ease-in-out infinite!important}
+      .hero-light{-webkit-animation:light-breathe 9s ease-in-out infinite!important;animation:light-breathe 9s ease-in-out infinite!important}
+      .hero-light::before{-webkit-animation:light-rays-move 14s ease-in-out infinite alternate!important;animation:light-rays-move 14s ease-in-out infinite alternate!important}
+      .hero-light::after{-webkit-animation:light-glow 9s ease-in-out infinite!important;animation:light-glow 9s ease-in-out infinite!important}
+      .gate-glow{-webkit-animation:gate-glow-breathe 9s ease-in-out infinite!important;animation:gate-glow-breathe 9s ease-in-out infinite!important}
+      .gate-glow::before,.gate-glow::after{-webkit-animation:gate-rays-sway 14s ease-in-out infinite alternate!important;animation:gate-rays-sway 14s ease-in-out infinite alternate!important}
+      .hero img.hero-img{-webkit-animation:whole-image-breathe 10s ease-in-out infinite!important;animation:whole-image-breathe 10s ease-in-out infinite!important}
+    }
+  
+    /* River-water light sparkle (Carrie Dec 13, 2026) */
+    .hero-sky::after{content:"";position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;opacity:.85;
+      background:
+        radial-gradient(circle at 18% 22%,rgba(255,252,220,.95) 0 2px,transparent 5px),
+        radial-gradient(circle at 34% 14%,rgba(255,244,190,.9) 0 1.6px,transparent 4px),
+        radial-gradient(circle at 52% 26%,rgba(255,255,240,.95) 0 2.4px,transparent 6px),
+        radial-gradient(circle at 68% 16%,rgba(255,240,180,.9) 0 1.8px,transparent 5px),
+        radial-gradient(circle at 82% 30%,rgba(255,252,225,.92) 0 2px,transparent 5px),
+        radial-gradient(circle at 26% 44%,rgba(255,246,205,.85) 0 1.7px,transparent 4px),
+        radial-gradient(circle at 60% 48%,rgba(255,252,230,.9) 0 2.1px,transparent 5px),
+        radial-gradient(circle at 76% 52%,rgba(255,242,185,.85) 0 1.6px,transparent 4px),
+        repeating-linear-gradient(102deg,transparent 0 34px,rgba(255,246,200,.14) 42px,transparent 58px),
+        repeating-linear-gradient(78deg,transparent 0 52px,rgba(255,255,235,.10) 62px,transparent 84px);
+      background-size:340px 260px,420px 300px,380px 280px,460px 320px,360px 270px,430px 310px,390px 290px,470px 330px,240px 240px,300px 300px;
+      -webkit-mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.75) 55%,transparent 92%);mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.75) 55%,transparent 92%);
+      will-change:background-position,opacity;
+      -webkit-animation:river-sparkle 7s ease-in-out infinite alternate,river-twinkle 2.8s ease-in-out infinite;
+      animation:river-sparkle 7s ease-in-out infinite alternate,river-twinkle 2.8s ease-in-out infinite}
+    @keyframes river-sparkle{
+      0%{background-position:0 0,40px 10px,-30px 20px,20px -10px,-50px 30px,30px 40px,-20px -20px,50px 10px,0 0,0 0}
+      50%{background-position:70px 26px,-60px 44px,80px -18px,-70px 36px,60px -24px,-80px 18px,70px 42px,-60px -30px,120px 60px,-150px 80px}
+      100%{background-position:140px -12px,30px 70px,-90px 48px,90px -34px,-110px 56px,100px -26px,-100px 66px,110px 28px,240px 120px,-300px 160px}}
+    @keyframes river-twinkle{0%,100%{opacity:.55}35%{opacity:.95}60%{opacity:.68}82%{opacity:1}}
+    .hero-light::before{-webkit-animation:light-rays-move 8s ease-in-out infinite alternate,river-ray-shimmer 3.4s ease-in-out infinite;animation:light-rays-move 8s ease-in-out infinite alternate,river-ray-shimmer 3.4s ease-in-out infinite}
+    @keyframes river-ray-shimmer{0%,100%{filter:blur(1.5px) brightness(1)}50%{filter:blur(1px) brightness(1.28)}}
+    @media (prefers-reduced-motion: reduce){
+      .hero-sky::after{-webkit-animation:river-sparkle 16s ease-in-out infinite alternate,river-twinkle 7s ease-in-out infinite!important;animation:river-sparkle 16s ease-in-out infinite alternate,river-twinkle 7s ease-in-out infinite!important}
+    }
   </style>
 </head>
 <body>
