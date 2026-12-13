@@ -1130,6 +1130,27 @@
     .hero-mission-overlay{padding:34% 20px 9%}
   }
 </style>
+<!-- whole-banner-seamless-animate-2026-12-13 -->
+<style>
+  /* Whole banner seamless animate, not top only (Carrie Dec 13, 2026) */
+  @keyframes hero-cloud-drift{0%{background-position:center 0;background-size:112% auto}
+    100%{background-position:center 6%;background-size:118% auto}}
+  @keyframes hero-ext-breathe{0%{transform:scale(1.03) translateY(1.2%);opacity:.94}
+    100%{transform:scale(1.10) translateY(-1.6%);opacity:1}}
+  @keyframes hero-light-sweep{0%{opacity:.35;transform:translateX(-4%)}
+    50%{opacity:.75}100%{opacity:.35;transform:translateX(4%)}}
+  .hero-horizontal-wrap{background-size:112% auto;
+    animation:hero-cloud-drift 26s ease-in-out infinite alternate;will-change:background-position}
+  .hero-cloud-ext{animation:hero-ext-breathe 18s ease-in-out infinite alternate;
+    will-change:transform,opacity;transform-origin:center bottom}
+  .hero-mission-overlay::before{content:"";position:absolute;inset:-40% -10% 0;pointer-events:none;
+    mix-blend-mode:screen;
+    background:radial-gradient(ellipse 55% 60% at 50% 30%,rgba(255,240,190,.34),rgba(255,226,145,.10) 55%,transparent 78%);
+    animation:hero-light-sweep 14s ease-in-out infinite alternate;will-change:opacity,transform}
+  .hero-mission-overlay .mission-statement{position:relative;z-index:1}
+  @media (prefers-reduced-motion:reduce){
+    .hero-horizontal-wrap,.hero-cloud-ext,.hero-mission-overlay::before{animation:none!important}}
+</style>
 </head>
 <body>
 
