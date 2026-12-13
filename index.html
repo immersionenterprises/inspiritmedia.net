@@ -163,6 +163,10 @@
   .fb-feed h3{margin-top:0}
   .fb-frame{width:100%;max-width:500px;margin:0 auto}
   .fb-frame iframe{width:100%;height:600px;border:0;overflow:hidden;display:block;border-radius:10px;background:var(--surface2)}
+  /* shop-button + fb-live-banner-center (Carrie Dec 13, 2026) */
+  .fb-feed{text-align:center}
+  .fb-feed .fb-banner-btn{display:block;width:min(500px,100%);margin:12px auto 0!important;text-align:center}
+  .fb-feed .fb-banner-btn img{margin-left:auto!important;margin-right:auto!important;object-position:center}
   @media (max-width:560px){ .fb-feeds{grid-template-columns:1fr} .fb-frame iframe{height:520px} }
 
   /* email capture (staged Dec 11, 2026 — wire MailerLite endpoint before publishing) */
@@ -1685,7 +1689,7 @@
 
 <script>
 (function(){
-  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab[data-panel]'));
   var defaultTitle = document.title;
   var aliases = {'heavens-angels':'book','play':'cherubs','watch':'cherubs','listen':'author'};
   var titles = {'book':"Heaven's Angels — Inspirit Media",'cherubs':'Inspirit: Cherubs in Training — Inspirit Media','chronicles':'Inspirit: Chronicles of Uriel — Inspirit Media','author':'Carrie Magalski, Author — Inspirit Media','faq':'Frequently Asked Questions — Inspirit Media'};
@@ -1705,12 +1709,27 @@
   tabs.forEach(function(t){
     t.addEventListener('click', function(){ show(t.getAttribute('data-panel'), false); });
   });
+  function openSupport(){
+    show('home', false);
+    try{ history.replaceState(null,'','#support'); }catch(e){}
+    setTimeout(function(){
+      var target=document.getElementById('support');
+      if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+    }, 60);
+  }
+  document.querySelectorAll('.donate-tab').forEach(function(b){
+    b.addEventListener('click', function(ev){ ev.preventDefault(); openSupport(); });
+  });
   document.querySelectorAll('[data-goto]').forEach(function(b){
-    b.addEventListener('click', function(){ show(b.getAttribute('data-goto'), false); });
+    b.addEventListener('click', function(){
+      var dest=b.getAttribute('data-goto');
+      if(dest==='support' || dest==='shop'){ openSupport(); } else { show(dest, false); }
+    });
   });
   // open on hash if present (#heavens-angels is the book page's own address)
   function openHash(){
     var h = (location.hash||'').replace('#','');
+    if(h==='support' || h==='shop'){ openSupport(); return; }
     h = aliases[h] || h;
     if(h && document.getElementById('panel-'+h)) show(h,false);
   }
@@ -1792,7 +1811,7 @@
       var panel = card.closest('.panel');
       if(panel && !panel.classList.contains('active')){
         document.querySelectorAll('.panel').forEach(function(p){ p.classList.toggle('active', p === panel); });
-        document.querySelectorAll('.tab').forEach(function(t){
+        document.querySelectorAll('.tab[data-panel]').forEach(function(t){
           t.setAttribute('aria-selected', ('panel-' + t.getAttribute('data-panel')) === panel.id ? 'true' : 'false');
         });
       }
@@ -1857,7 +1876,7 @@
       if(panel.id === 'panel-community' && !frame.getAttribute('src')) frame.setAttribute('src', frame.getAttribute('data-src'));
     });
   }
-  document.querySelectorAll('.tab').forEach(function(tab){
+  document.querySelectorAll('.tab[data-panel]').forEach(function(tab){
     tab.addEventListener('click', function(){ wakePanel(document.getElementById('panel-' + tab.getAttribute('data-panel'))); });
   });
   wakePanel(document.querySelector('.panel.active'));
