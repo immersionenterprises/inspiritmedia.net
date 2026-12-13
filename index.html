@@ -705,9 +705,9 @@
       .hero-gold-line{margin-top:12px}
     }
 
-    /* Gates deeper + right for depth, clear of logo (Carrie Dec 13, 2026).
-       A second copy of the same image, clipped to the gate only and
-       deepened (richer gold, stronger contrast), sits exactly over the
+    /* Gates right for depth, clear of logo; gold lightened to match
+       the logo (Carrie Dec 13, 2026). A second copy of the same
+       image, clipped to the gate only and lightened, sits exactly over the
        gate in the frame — same geometry, so it aligns at every size.
        No extra light added; the image's own light still moves. */
     .hero img.hero-gate-deep{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
@@ -715,7 +715,7 @@
       clip-path:ellipse(10.5% 19% at 78.5% 33%);
       -webkit-mask-image:radial-gradient(ellipse 11% 20% at 78.5% 33%,#000 58%,rgba(0,0,0,.55) 78%,transparent 96%);
       mask-image:radial-gradient(ellipse 11% 20% at 78.5% 33%,#000 58%,rgba(0,0,0,.55) 78%,transparent 96%);
-      filter:saturate(1.75) contrast(1.28) brightness(.8) hue-rotate(-7deg)}
+      filter:saturate(1.22) contrast(1.04) brightness(1.18) hue-rotate(-3deg)}
     @media (max-width:720px){
       /* Shift the whole scene right so the gate clears the logo wing,
          and nudge Welcome/logo left — depth between logo and gate. */
