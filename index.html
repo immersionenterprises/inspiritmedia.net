@@ -1403,6 +1403,11 @@
         #home-quiz .hq-result{font-size:clamp(2.3rem,10vw,3.4rem);line-height:1.05;margin:0 0 14px;color:#e8c98a}
         #home-quiz .hq-quote{font-style:italic;font-size:1.2rem;line-height:1.5;color:#f7efdb;margin:0 auto 14px;max-width:36ch}
         #home-quiz .hq-desc{margin:0 auto 22px;max-width:46ch}
+        /* quiz-font-fix-v1-2026-12-14: site-wide font-color !important rules turned quiz text dark-on-navy in light mode (Carrie Dec 14 2026); keep cream/gold on the navy quiz box in both modes */
+        #home-quiz .hq-box p,#home-quiz .hq-box .hq-q,#home-quiz .hq-box .hq-quote{color:#f7efdb!important}
+        #home-quiz .hq-box .hq-eyebrow,#home-quiz .hq-box .hq-label,#home-quiz .hq-box .hq-result{color:#e8c98a!important}
+        #home-quiz .hq-box .hq-answer{color:#f7efdb!important}
+        #home-quiz .hq-box .btn.ghost{color:#f7efdb!important;border-color:rgba(232,201,138,.65)!important;background:transparent!important}
       </style>
       <div class="hq-box">
         <div class="hq-screen active" id="hq-start">
