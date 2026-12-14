@@ -1255,6 +1255,23 @@
 @media (max-width:900px){#panel-kids .cherub-strip{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media (max-width:560px){#panel-kids .cherub-strip{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}}
 </style>
+<!-- kids-fullwidth-v2-2026-12-13 -->
+<style>
+#panel-kids{width:100%;max-width:none;min-width:0}
+#panel-kids *,#panel-kids *::before,#panel-kids *::after{min-width:0}
+#panel-kids .lede{max-width:none;width:100%}
+#panel-kids .verdict{width:100%;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr))}
+#panel-kids .verdict .card{width:100%}
+#panel-kids .cherub-strip,#panel-kids .kids-by-kids-banner,#panel-kids .creative-writing-under{width:100%;max-width:100%}
+#panel-kids .kids-form{width:100%;max-width:none;margin:18px 0;grid-template-columns:minmax(0,1fr)}
+#panel-kids .kids-form label{width:100%;grid-template-columns:minmax(0,1fr)}
+#panel-kids .kids-form input,#panel-kids .kids-form select,#panel-kids .kids-form textarea,#panel-kids .kids-form button{width:100%;max-width:100%}
+#panel-kids .kids-form input[type="checkbox"]{width:auto}
+#panel-kids .kids-consent{grid-template-columns:auto minmax(0,1fr)}
+#panel-kids .kids-consent span{overflow-wrap:break-word}
+#panel-kids .fineprint a{overflow-wrap:anywhere}
+@media (max-width:560px){#panel-kids .verdict{grid-template-columns:minmax(0,1fr)}}
+</style>
 </head>
 <body>
 
