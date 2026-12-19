@@ -2156,9 +2156,17 @@
     b.addEventListener('click', function(ev){ ev.preventDefault(); openSupport(); });
   });
   document.querySelectorAll('[data-goto]').forEach(function(b){
-    b.addEventListener('click', function(){
+    b.addEventListener('click', function(ev){
       var dest=b.getAttribute('data-goto');
+      var scrollTarget=b.getAttribute('data-scroll-target') || ('panel-' + (aliases[dest] || dest));
+      ev.preventDefault();
       if(dest==='support' || dest==='shop'){ openSupport(dest); } else { show(dest, false); }
+      if(dest!=='support' && dest!=='shop' && scrollTarget){
+        setTimeout(function(){
+          var target=document.getElementById(scrollTarget);
+          if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+        }, 80);
+      }
     });
   });
   // open on hash if present (#heavens-angels is the book page's own address)
