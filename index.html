@@ -2360,5 +2360,49 @@ v.addEventListener('ended',function(){var p=v.play();if(p&&p.catch)p.catch(funct
   });
 })();
 </script>
+<!-- white-on-blue-v1-2026-12-19: Carrie Dec 19, 2026 — anytime there is a blue
+     background, fonts are white. Blue/navy bands in both modes, and the whole
+     dark-mode page (navy background), now use pure white text. Gold stays as
+     borders, rules and button backgrounds (dark text on gold is unchanged);
+     pale/cream/gold-tint backgrounds keep their dark or gold text. -->
+<style>
+  /* Blue/navy bands, both modes */
+  .play-cta,.play-cta h3,.play-cta p,
+  .book-feature,.book-feature h3,.book-feature p,.book-feature .tag,
+  .book-feature .book-quote,.book-feature .book-meta,.book-feature .book-link,
+  .book-feature .sale-note,
+  .podcast-band,.podcast-band h3,.podcast-band h4,.podcast-band p,
+  .podcast-band .pq,.podcast-band button,
+  .announce-coloring,.announce-coloring h2,.announce-coloring p,
+  .announce-coloring .tag,.announce-coloring .credit,
+  #home-quiz .hq-box,#home-quiz .hq-box p,#home-quiz .hq-box .hq-q,
+  #home-quiz .hq-box .hq-quote,#home-quiz .hq-box .hq-eyebrow,
+  #home-quiz .hq-box .hq-label,#home-quiz .hq-box .hq-result,
+  #home-quiz .hq-box .hq-answer,#home-quiz .hq-box .btn.ghost,
+  .hero p,.hero p.mission-statement,.hero-mission-overlay .mission-statement,
+  .hero-mission-overlay .mission-end,.hero-ages span,.hero-gold-line::after,
+  .panel .play-cta p,.panel .book-feature p,.panel .book-feature .tag,
+  .panel .book-feature .book-meta,.panel .book-feature .book-link,
+  .panel .book-feature .sale-note,.panel .podcast-band p,.panel .podcast-band .pq,
+  .toast,.visual-credit,.addr{color:#ffffff!important}
+  .hero-welcome{color:#ffffff!important;-webkit-text-fill-color:#ffffff!important}
+  /* Dark mode: the page background itself is navy, so all text on it is white */
+  @media (prefers-color-scheme: dark){
+    :root{--ink:#ffffff;--muted:#ffffff;--accent:#ffffff}
+    body{color:#ffffff}
+    .panel h2,.panel h3,.panel h4,.subh,.inspirit-title,.book-title,.book-h,
+    .panel .quick-card b,.panel .cherub-mini b,.panel .treasure-banner b,
+    .panel .tag,.panel .book-eyebrow,.panel .cherub-mini span,
+    .panel p,.panel li,.panel .lede,.panel .quick-card .sub,.panel .embed-fallback,
+    .panel small,.panel .fineprint,.panel .cover-cap,
+    .panel a:not(.btn):not(.tab),.panel .btn.ghost,
+    footer,footer a,figcaption,
+    .card .tag,.quick-card .tag,.embed-card .tag,.choir-card .tag,
+    .cast-card span,.verse .who,.stars,.list .ic,
+    #panel-home>h2,#panel-home>h2::after,#panel-home .subh{color:#ffffff!important}
+    .signup-form input{color:#ffffff!important}
+    .signup-form input::placeholder{color:#ffffff}
+  }
+</style>
 </body>
 </html>
