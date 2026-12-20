@@ -1582,6 +1582,7 @@
   <section class="panel" id="panel-cherubs" role="tabpanel" aria-labelledby="tab-cherubs">
     <h2 class="inspirit-title">Inspirit: Cherubs in Training</h2>
     <div><span class="section-age">Ages 3–5</span></div>
+<div class="adventure-explainer" style="background:#102a5c;border:2px solid #c9a227;border-radius:20px;padding:14px 16px;margin:12px 0;color:#ffffff;font:18px/1.55 system-ui"><b style="color:#ffffff">This page is a children&rsquo;s interactive adventure for ages 3&ndash;5.</b> Tap Twinkling Star to listen, meet Seraphim Angel Krista and the seven cherubs, tap a cherub card to meet each friend, play <em>Virtue Quest</em>, download coloring treasures, and sing along with &ldquo;Angel Day.&rdquo; Big pictures and gentle voices &mdash; no reading required, no timers, and no losing.</div>
         <!-- cherubs-page-order-v1-2026-12-13: Krista + cherubs picture/explanation, game, angel books, coloring/downloads -->
 <figure class="group-hero">
       <picture>
@@ -2447,6 +2448,94 @@ v.addEventListener('ended',function(){var p=v.play();if(p&&p.catch)p.catch(funct
     try{ history.replaceState(null, '', '#' + (name === 'book' ? 'heavens-angels' : name)); }catch(e){}
     panel.scrollIntoView({block:'start'});
   }, true);
+})();
+</script>
+
+<!-- twinkle-narrator-dec20: Carrie approved Preview 3 Dec 20, 2026. Twinkling Star narrator, Cherubs panel only, tap-to-play, low Angel Day music under voice in the MP3. -->
+<style id="twinkle-narrator-dec20-css">
+#twinkle{position:fixed;right:14px;bottom:14px;z-index:60;display:none;align-items:flex-end;gap:10px;max-width:min(430px,calc(100vw - 20px));font-family:system-ui}
+#twinkle.show{display:flex;animation:twinkle-pop .6s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes twinkle-pop{from{transform:translateY(110px) scale(.75);opacity:0}to{transform:none;opacity:1}}
+#twinkle-bubble{background:#fffdf4;color:#25234d;border:3px solid #f4c95d;border-radius:22px 22px 6px 22px;padding:13px;box-shadow:0 16px 40px #0008}
+#twinkle-bubble b{color:#7a5410}
+#twinkle-line{margin:6px 0 10px;line-height:1.45;min-height:42px;color:#25234d}
+#twinkle-bubble button{border:0;border-radius:999px;padding:11px 15px;font:800 15px system-ui;cursor:pointer;background:#f4c95d;color:#141836;touch-action:manipulation}
+#twinkle-stop{background:#eee!important;margin-left:6px}
+#twinkle-close{float:right;background:transparent!important;padding:2px 6px!important}
+#twinkle-avatar{flex:0 0 92px;width:92px;height:92px;border-radius:50%;border:4px solid #f4c95d;padding:0;overflow:hidden;background:#6f9be8;box-shadow:0 12px 30px #0009;cursor:pointer;animation:twinkle-float 3s ease-in-out infinite}
+#twinkle-avatar img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block}
+@keyframes twinkle-float{50%{transform:translateY(-7px)}}
+#twinkle-nav{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+#twinkle-nav button{background:#25234d!important;color:#ffe9a8!important;padding:8px 11px!important;font-size:13px!important}
+#twinkle-note{display:block;margin-top:8px;font-size:12px;color:#665}
+#panel-cherubs .cast-card{cursor:pointer}
+#panel-cherubs .cast-card.twinkle-active{outline:4px solid #f4c95d;outline-offset:2px;box-shadow:0 0 0 6px #f4c95d55,0 14px 28px #0004}
+#panel-cherubs .subh{margin-top:18px}
+@media(max-width:560px){#twinkle-avatar{flex-basis:72px;width:72px;height:72px}#twinkle-bubble{font-size:14px}}
+@media(prefers-reduced-motion:reduce){#twinkle,#twinkle-avatar{animation:none!important}}
+</style>
+<div id="twinkle" aria-label="Twinkling Star narrator">
+ <div id="twinkle-bubble"><button id="twinkle-close" aria-label="Hide Twinkling Star">✕</button>
+ <b>✦ Twinkling Star</b><p id="twinkle-line">Hi! I'm Twinkling Star. Tap play and I'll introduce Seraphim Angel Krista and the seven cherubs.</p>
+ <button id="twinkle-play">▶ Tap to play</button><button id="twinkle-stop">Stop</button>
+ <audio id="twinkle-audio" controls preload="metadata" playsinline style="width:100%;margin-top:10px" src="assets/twinkling-narrator.mp3"></audio>
+ <div id="twinkle-nav"><button type="button" data-twinkle-go="cast">Meet the cherubs</button><button type="button" data-twinkle-go="game">Play the game</button><button type="button" data-twinkle-go="downloads">Coloring &amp; treasures</button><button type="button" data-twinkle-go="video">Angel Day song</button></div>
+ <span id="twinkle-note">Twinkling Star is an AI-assisted narrator. Nothing plays automatically.</span></div>
+ <button id="twinkle-avatar" aria-label="Twinkling Star — tap to play or pause narration"><img src="assets/twinkling-star.jpg" alt="Twinkling Star, a cute angel with pink hair, pink eyes, halo, wings, and a white dress"></button>
+</div>
+<script id="twinkle-narrator-dec20-js">
+(function(){
+var lines=[
+["Hi! I'm Twinkling Star. Welcome to Inspirit, Cherubs in Training!",-1],
+["This is Seraphim Angel Krista. She guides the seven cherubs with love.",-1],
+["Jesse Justice teaches justice, standing up for what is right and treating everyone fairly.",0],
+["Thomas Truth teaches truth, with his little white dove.",1],
+["Hannah Hope teaches hope, with her butterfly.",2],
+["Francesca Faith teaches faith, with her golden fish.",3],
+["Peter Patience teaches patience, with his olive branch.",4],
+["Chloe Charity teaches charity, sharing with a happy heart.",5],
+["And Laja Love teaches love, with her beautiful rose.",6],
+["Tap Play the game to earn their symbol keys in Virtue Quest, or tap Coloring and treasures to download pages to color. Have fun, little cherubs!",-1]];
+var starts=[0,5.53,10.95,17.54,21.94,25.26,29.26,33.36,38.09,42.62];
+var wrap=document.getElementById('twinkle'),bubble=document.getElementById('twinkle-bubble'),
+lineEl=document.getElementById('twinkle-line'),playBtn=document.getElementById('twinkle-play'),
+audio=document.getElementById('twinkle-audio'),panel=document.getElementById('panel-cherubs');
+var cards=Array.prototype.slice.call(panel.querySelectorAll('.cast .cast-card'));
+var current=-1,hidden=false;
+function clearActive(){cards.forEach(function(c){c.classList.remove('twinkle-active')})}
+function showLine(i,scroll){if(i===current&&!scroll)return;current=i;lineEl.textContent=lines[i][0];clearActive();
+ var idx=lines[i][1];if(idx>=0&&cards[idx]){cards[idx].classList.add('twinkle-active');
+ if(scroll)cards[idx].scrollIntoView({behavior:'smooth',block:'center'});}}
+function syncVisibility(){
+ var on=panel.classList.contains('active')||location.hash==='#cherubs'||location.hash==='#panel-cherubs';
+ wrap.classList.toggle('show',on&&!hidden);
+ if(!on&&!audio.paused){audio.pause();}
+}
+new MutationObserver(syncVisibility).observe(panel,{attributes:true,attributeFilter:['class']});
+window.addEventListener('hashchange',syncVisibility);
+document.addEventListener('click',function(){setTimeout(syncVisibility,60)},true);
+syncVisibility();
+function toggle(){bubble.style.display='';hidden=false;syncVisibility();
+ if(audio.paused){var p=audio.play();if(p&&p.catch)p.catch(function(){});}else{audio.pause();}}
+playBtn.addEventListener('click',toggle);
+document.getElementById('twinkle-avatar').addEventListener('click',toggle);
+document.getElementById('twinkle-stop').addEventListener('click',function(){audio.pause();audio.currentTime=0;current=-1;clearActive();lineEl.textContent="Hi! I'm Twinkling Star. Tap play and I'll introduce Seraphim Angel Krista and the seven cherubs.";});
+document.getElementById('twinkle-close').addEventListener('click',function(){bubble.style.display='none';});
+audio.addEventListener('play',function(){playBtn.textContent='⏸ Pause';});
+audio.addEventListener('pause',function(){playBtn.textContent='▶ Tap to play';});
+audio.addEventListener('ended',function(){playBtn.textContent='▶ Tap to play';clearActive();});
+audio.addEventListener('timeupdate',function(){var t=audio.currentTime,i=0;
+ for(var k=0;k<starts.length;k++){if(t>=starts[k])i=k;}
+ showLine(i,true);});
+cards.forEach(function(card,idx){card.setAttribute('tabindex','0');card.setAttribute('role','button');
+ function pick(){var i=lines.findIndex(function(l){return l[1]===idx});if(i>=0){bubble.style.display='';hidden=false;syncVisibility();current=-1;showLine(i,false);}}
+ card.addEventListener('click',pick);
+ card.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();pick();}});});
+document.querySelectorAll('[data-twinkle-go]').forEach(function(btn){btn.addEventListener('click',function(){
+ var go=btn.getAttribute('data-twinkle-go');
+ if(go==='downloads'){var tab=document.querySelector('.tab[data-panel="downloads"]');if(tab)tab.click();return;}
+ var target=go==='cast'?panel.querySelector('.cast'):document.getElementById(go==='game'?'cherubs-game':'cherubs-video');
+ if(target)target.scrollIntoView({behavior:'smooth',block:'start'});});});
 })();
 </script>
 </body>
