@@ -1769,8 +1769,8 @@
   <video class="hero-wings-video desktop" autoplay muted loop playsinline preload="auto" poster="assets/hero-wings-poster-desktop.jpg" src="assets/hero-wings-desktop.mp4" aria-label="Welcome to Inspirit — vivid golden gates and celestial river flowing, white doves flying, Inspirit Media logo wings moving gently above the mission statement (vivid-image-banner-v7)"></video>
   <div class="hero-wings-bar">
     <div class="hero-ctas" aria-label="Start here">
-      <button class="btn gold" type="button" data-embed-target="home-game">▶ Play Free Virtue Quest</button>
-      <button class="btn" type="button" data-embed-target="home-video">▶ Watch “Angel Day”</button>
+      <a class="btn gold" href="https://muse.ai/s/inspirit-virtue-quest-hxy6xrp5xrpn7xj/nP5OljEyax7K-RUFC7wVww0gFx0CE5hqXaqQdsASM8w" target="_blank" rel="noopener noreferrer">▶ Play Free Virtue Quest</a>
+      <a class="btn" href="https://youtu.be/MkytNU5FYeU" target="_blank" rel="noopener noreferrer">▶ Watch “Angel Day”</a>
     </div>
     <div class="hero-gold-line" aria-hidden="true"></div>
   </div>
@@ -2114,6 +2114,12 @@
         <div class="photo"><img src="assets/young-world-cleaned.webp" width="540" height="949" alt="Archangel Uriel seen from behind with great white wings, standing on clouds before the golden city of the young world" loading="lazy" style="display:block;width:100%;height:auto;object-fit:contain;object-position:center" /></div>
       </figure>
     </div>
+    <div class="chronicles-music" style="background:#102a5c;border:2px solid #c9a227;border-radius:20px;padding:16px 18px;margin:16px auto;max-width:760px;text-align:center">
+      <h3 style="color:#ffffff;margin:0 0 4px">♪ “Angel Day” — the Inspirit theme song</h3>
+      <p style="color:#ffffff;margin:0 0 10px">Tap play to listen while you meet the older angels.</p>
+      <button class="btn gold" type="button" id="chronicles-music-btn" aria-pressed="false">▶ Play “Angel Day”</button>
+      <audio id="chronicles-music-audio" controls preload="metadata" playsinline src="assets/angel-day-theme.mp3" style="width:100%;margin-top:12px"></audio>
+    </div>
     <p class="lede">For older children: Inspirit grows up. The celestial world grows more intense, and the same seven angels — Jesse, Thomas, Hannah, Francesca, Peter, Chloe, and Laja, now older — still teach the virtues, but now they go into battle with the other forces to save souls.</p>
     <style id="older-angels-chronicles-dec20">
       .older-angels-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:16px 0 8px}
@@ -2184,7 +2190,7 @@
         <div class="book-cta">
           <a class="btn gold" href="https://shop.ingramspark.com/b/084?params=VNuA9mLpFfgu8Ia2OnIWOe8KPjI4xdc5EU7CU8qkTVw" target="_blank" rel="noopener noreferrer">Buy the Hardcover</a>
           <a class="btn gold" href="https://shop.ingramspark.com/b/084?params=Eayu9V0oTHnScHRGZr8NPS81mq1tFDJnBZim3tP5rDO" target="_blank" rel="noopener noreferrer">Buy the Paperback</a><a class="btn gold" href="https://www.amazon.com/dp/B0HV5C63DV" target="_blank" rel="noopener noreferrer">Buy the Kindle eBook</a>
-          <button class="btn ghost" type="button" id="lookInside">Look inside</button>
+          <button class="btn gold" type="button" id="lookInside">Look inside</button>
         </div>
         <p class="sale-note">On sale now.</p>
       </div>
@@ -2324,7 +2330,7 @@
       <p>The book, the game, the song, and the podcast serve one mission: hope, healing, and truth for every reader, especially families.</p>
       <p style="margin:18px 0 6px"><img src="assets/carrie-magalski-author-thumb.webp" alt="Carrie Magalski, author of Heaven's Angels" loading="lazy" style="width:120px;height:120px;object-fit:cover;border-radius:50%;border:2px solid var(--gold);display:block" /></p>
       <p style="margin:0 0 12px"><b>Carrie Magalski</b> · Author</p>
-      <p><button class="btn ghost small" type="button" data-goto="about">Read more on About Us →</button></p>
+      <p><button class="btn gold small" type="button" data-goto="about">Read more on About Us →</button></p>
     </div>
   </section>
 
@@ -2957,6 +2963,34 @@ document.querySelectorAll('[data-twinkle-go]').forEach(function(btn){btn.addEven
  if(go==='downloads'){var tab=document.querySelector('.tab[data-panel="downloads"]');if(tab)tab.click();return;}
  var target=go==='cast'?panel.querySelector('.cast'):document.getElementById(go==='game'?'cherubs-game':'cherubs-video');
  if(target)target.scrollIntoView({behavior:'smooth',block:'start'});});});
+})();
+</script>
+
+<script id="hub-buttons-music-fix-dec22">
+/* Carrie Dec 22, 2026: hero Play/Watch buttons pointed at missing
+   home-game/home-video ids (dead taps) — now real links above.
+   Chronicles music: visible tap-to-play Angel Day player (iPhone-safe,
+   native audio, visible play/pause state). Pauses hidden header bed. */
+(function(){
+  var btn=document.getElementById('chronicles-music-btn');
+  var audio=document.getElementById('chronicles-music-audio');
+  if(!btn||!audio) return;
+  function sync(){
+    var playing=!audio.paused && !audio.ended;
+    btn.textContent=playing?'⏸ Pause “Angel Day”':'▶ Play “Angel Day”';
+    btn.setAttribute('aria-pressed', playing?'true':'false');
+  }
+  btn.addEventListener('click', function(){
+    if(audio.paused){
+      var frame=document.getElementById('header-audio-frame');
+      if(frame && frame.contentWindow){
+        frame.contentWindow.postMessage(JSON.stringify({event:'command',func:'pauseVideo',args:[]}),'*');
+      }
+      var p=audio.play(); if(p&&p.catch)p.catch(function(){ sync(); });
+    } else { audio.pause(); }
+  });
+  ['play','pause','ended'].forEach(function(ev){ audio.addEventListener(ev, sync); });
+  sync();
 })();
 </script>
 </body>
