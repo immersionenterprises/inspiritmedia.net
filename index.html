@@ -1765,7 +1765,15 @@
 .follow-along-btns .btn{flex:1 1 200px;text-align:center;white-space:normal;line-height:1.25}
 @media(max-width:640px){.follow-along-btns{flex-direction:column}.follow-along-btns .btn{flex:none;width:100%}}
 .fb-fallback-note{color:#fff;background:#102a4c;border:1px solid #d4af37;border-radius:12px;padding:14px;margin:12px 0;text-align:center}
-</style></head>
+</style><style id="mission-overlap-fix-dec22">
+/* Carrie Dec 22 2026: mission box overlapping text on first page — clear spacing around box */
+#panel-home .rev-intro p.rev-sub{margin-bottom:0}
+#panel-home .mission-statement-block{position:relative;clear:both;box-sizing:border-box;margin:30px auto 32px!important;padding:28px 24px!important}
+#panel-home .mission-statement-block p{position:static;line-height:1.65}
+#panel-home .rev-intro .rev-btns{margin-top:6px;clear:both}
+@media(max-width:640px){#panel-home .mission-statement-block{margin:26px auto 28px!important;padding:24px 18px!important}}
+</style>
+</head>
 <body>
 
 <header class="hero hero-wings">
