@@ -2460,17 +2460,24 @@
     <div class="fb-feeds">
       <div class="card fb-feed">
         <span class="tag">Facebook</span>
+        <h3>Inspirit</h3>
+        <p>Cherubs, Chronicles, songs, and family moments from Inspirit.</p>
+        <div class="fb-frame"><iframe title="Inspirit on Facebook — latest posts" data-src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2F2252821551708453&amp;tabs=timeline&amp;width=500&amp;height=600&amp;small_header=false&amp;adapt_container_width=true&amp;hide_cover=false&amp;show_facepile=true" loading="lazy" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe></div>
+        <div class="go"><a class="btn small gold" href="https://www.facebook.com/2252821551708453" target="_blank" rel="noopener noreferrer">Open Inspirit on Facebook →</a></div>
+      </div>
+      <div class="card fb-feed">
+        <span class="tag">Facebook</span>
         <h3>Heaven's Angels Book</h3>
         <p>News and reflections from <em>Heaven's Angels</em> by Carrie Magalski, with artwork by Dona Gelsinger.</p>
         <div class="fb-frame"><iframe title="Heaven's Angels Book on Facebook — latest posts" data-src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FHeavensAngelsBook&amp;tabs=timeline&amp;width=500&amp;height=600&amp;small_header=false&amp;adapt_container_width=true&amp;hide_cover=false&amp;show_facepile=true" loading="lazy" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe></div>
-        <a class="fb-banner-btn" href="https://www.facebook.com/HeavensAngelsBook" target="_blank" rel="noopener noreferrer" aria-label="Heaven's Angels Book on Facebook — artwork by Dona Gelsinger" style="display:block;margin-top:12px"><img src="assets/facebook-heavens-angels-book-banner.webp" alt="Heaven's Angels Book on Facebook — artwork by Dona Gelsinger" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--gold)" /></a>
+        <a class="fb-banner-btn" href="https://www.facebook.com/HeavensAngelsBook" target="_blank" rel="noopener noreferrer" aria-label="Heaven's Angels Book on Facebook — artwork by Dona Gelsinger" style="display:block;margin-top:12px"><img src="assets/facebook-heavens-angels-book-banner.webp" alt="Heaven's Angels Book on Facebook — artwork by Dona Gelsinger" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--gold)" /></a><div class="go"><a class="btn small gold" href="https://www.facebook.com/HeavensAngelsBook" target="_blank" rel="noopener noreferrer">Open Heaven's Angels Book on Facebook →</a></div>
       </div>
       <div class="card fb-feed">
         <span class="tag">Facebook</span>
         <h3>Angel Stories</h3>
         <p>Stories of angels at work in everyday life, shared for encouragement and hope.</p>
         <div class="fb-frame"><iframe title="Angel Stories on Facebook — latest posts" data-src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fheavensangelsstories&amp;tabs=timeline&amp;width=500&amp;height=600&amp;small_header=false&amp;adapt_container_width=true&amp;hide_cover=false&amp;show_facepile=true" loading="lazy" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe></div>
-        <a class="fb-banner-btn" href="https://www.facebook.com/heavensangelsstories" target="_blank" rel="noopener noreferrer" aria-label="Angel Stories on Facebook" style="display:block;margin-top:12px"><img src="assets/facebook-angel-stories-banner.webp" alt="Angel Stories on Facebook" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--gold)" /></a>
+        <a class="fb-banner-btn" href="https://www.facebook.com/heavensangelsstories" target="_blank" rel="noopener noreferrer" aria-label="Angel Stories on Facebook" style="display:block;margin-top:12px"><img src="assets/facebook-angel-stories-banner.webp" alt="Angel Stories on Facebook" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--gold)" /></a><div class="go"><a class="btn small gold" href="https://www.facebook.com/heavensangelsstories" target="_blank" rel="noopener noreferrer">Open Angel Stories on Facebook →</a></div>
       </div>
     </div>
   </section>
@@ -2991,6 +2998,35 @@ document.querySelectorAll('[data-twinkle-go]').forEach(function(btn){btn.addEven
   });
   ['play','pause','ended'].forEach(function(ev){ audio.addEventListener(ev, sync); });
   sync();
+})();
+</script>
+<script>
+/* Facebook feeds fix (Carrie Dec 22, 2026): load plugin when community
+   panel is visible however it was opened (tab, card, hash, /community/),
+   not only on tab click. Fallback gold buttons remain if Facebook
+   tracking protection blocks the plugin. */
+(function(){
+  function loadFeeds(){
+    var panel=document.getElementById('panel-community');
+    if(!panel) return;
+    var visible = panel.classList.contains('active') || panel.offsetParent!==null || location.hash.indexOf('community')>-1;
+    if(!visible) return;
+    panel.querySelectorAll('iframe[data-src]').forEach(function(f){
+      if(!f.getAttribute('src')) f.setAttribute('src', f.getAttribute('data-src'));
+    });
+  }
+  document.addEventListener('click', function(){ setTimeout(loadFeeds,50); setTimeout(loadFeeds,400); }, true);
+  window.addEventListener('hashchange', loadFeeds);
+  window.addEventListener('load', loadFeeds);
+  if('MutationObserver' in window){
+    var panel=document.getElementById('panel-community');
+    if(panel) new MutationObserver(loadFeeds).observe(panel,{attributes:true,attributeFilter:['class','style','hidden']});
+  }
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting) loadFeeds(); }); });
+    document.querySelectorAll('.fb-frame').forEach(function(el){ io.observe(el); });
+  }
+  loadFeeds();
 })();
 </script>
 </body>
