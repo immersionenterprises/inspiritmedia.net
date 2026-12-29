@@ -104,7 +104,7 @@
    "@type": "Person",
    "name": "Carrie Magalski",
    "jobTitle": "Author",
-   "description": "Carrie Magalski is the author of Heaven's Angels (2015), a children's book narrated by Archangel Uriel and grounded in St. Thomas Aquinas' Summa Theologica, and Creator of Inspirit: Cherubs in Training and Chronicles of Uriel, co-written with Max Wasa.",
+   "description": "Carrie Magalski is the author of Heaven's Angels (2015), a children's book narrated by Archangel Uriel and grounded in St. Thomas Aquinas' Summa Theologica, and creator of Inspirit: Cherubs in Training and Chronicles of Uriel, developed and written with Max Wasa.",
    "url": "https://inspiritmedia.net/about/",
    "sameAs": [
     "https://www.goodreads.com/author/show/14674273.Carrie_Magalski"
@@ -194,7 +194,7 @@
    "@type": "CreativeWorkSeries",
    "@id": "https://inspiritmedia.net/cherubs/#series",
    "name": "Inspirit: Cherubs in Training",
-   "description": "A children's interactive adventure for ages 3–5, created and written by Carrie Magalski and Max Wasa. Seraphim Angel Krista guides the seven cherubs — Jesse Justice, Thomas Truth, Hannah Hope, Francesca Faith, Peter Patience, Chloe Charity, and Laja Love — each teaching one virtue: justice, truth, hope, faith, patience, charity, and love. Play the free Virtue Quest game, watch the Angel Day theme song and music video, meet the cherubs, and download free coloring treasures.",
+   "description": "A children's interactive adventure for ages 3–5. Inspirit was created by Carrie Magalski, and developed and written with Max Wasa. Seraphim Angel Krista guides the seven cherubs — Jesse Justice, Thomas Truth, Hannah Hope, Francesca Faith, Peter Patience, Chloe Charity, and Laja Love — each teaching one virtue: justice, truth, hope, faith, patience, charity, and love. Play the free Virtue Quest game, watch the Angel Day theme song and music video, meet the cherubs, and download free coloring treasures.",
    "url": "https://inspiritmedia.net/cherubs/",
    "image": "https://inspiritmedia.net/assets/krista-seven-cherubs-canonical-dec21.webp",
    "inLanguage": "en-US",
@@ -212,10 +212,6 @@
    "creator": [
     {
      "@id": "https://inspiritmedia.net/about/#person"
-    },
-    {
-     "@type": "Person",
-     "name": "Max Wasa"
     }
    ],
    "author": [
@@ -303,10 +299,6 @@
    "creator": [
     {
      "@id": "https://inspiritmedia.net/about/#person"
-    },
-    {
-     "@type": "Person",
-     "name": "Max Wasa"
     }
    ]
   },
@@ -336,7 +328,7 @@
    "@id": "https://inspiritmedia.net/chronicles/#work",
    "name": "Inspirit: Chronicles of Uriel",
    "url": "https://inspiritmedia.net/chronicles/",
-   "description": "Inspirit: Chronicles of Uriel is the Inspirit story for older children, co-written by Carrie Magalski and Max Wasa. The same seven angels, now older, still teach the virtues in a more intense celestial world, going into battle with the other forces to save souls. The novel is copyright 2009 and registered with the Writers Guild of America (#2070032), and its pilot script is Walking with Grace.",
+   "description": "Inspirit: Chronicles of Uriel is the Inspirit story for older children. Inspirit was created by Carrie Magalski, and developed and written with Max Wasa. The same seven angels, now older, still teach the virtues in a more intense celestial world, going into battle with the other forces to save souls. The novel is copyright 2009 and registered with the Writers Guild of America (#2070032), and its pilot script is Walking with Grace.",
    "dateCreated": "2009",
    "inLanguage": "en-US",
    "author": [
@@ -351,10 +343,6 @@
    "creator": [
     {
      "@id": "https://inspiritmedia.net/about/#person"
-    },
-    {
-     "@type": "Person",
-     "name": "Max Wasa"
     }
    ],
    "audience": {
@@ -427,7 +415,7 @@
      "name": "What is Inspirit: Chronicles of Uriel?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Inspirit: Chronicles of Uriel is the Inspirit story for older children, co-written by Carrie Magalski and Max Wasa. The same seven angels, now older, still teach the virtues in a more intense celestial world, going into battle with the other forces to save souls. The novel is copyright 2009 and registered with the Writers Guild of America (#2070032), and its pilot script is Walking with Grace."
+      "text": "Inspirit: Chronicles of Uriel is the Inspirit story for older children. Inspirit was created by Carrie Magalski, and developed and written with Max Wasa. The same seven angels, now older, still teach the virtues in a more intense celestial world, going into battle with the other forces to save souls. The novel is copyright 2009 and registered with the Writers Guild of America (#2070032), and its pilot script is Walking with Grace."
      }
     },
     {
@@ -1773,6 +1761,14 @@
 #panel-home .rev-intro .rev-btns{margin-top:6px;clear:both}
 @media(max-width:640px){#panel-home .mission-statement-block{margin:26px auto 28px!important;padding:24px 18px!important}}
 </style>
+
+<style id="signup-dec28">
+.signup-live{background:#0B2C5F;color:#fff;border:1px solid rgba(212,175,55,.65);border-radius:18px;padding:26px 22px;margin:28px auto;max-width:760px;text-align:center;box-shadow:0 10px 26px rgba(18,37,68,.18)}
+.signup-live h2,.signup-live h3{color:#fff!important;margin:0 0 8px}
+.signup-live p{color:#fff!important;margin:0 auto 16px;max-width:620px;line-height:1.6}
+.signup-live .fineprint{font-size:.85rem;margin:14px auto 0;opacity:.92}
+.signup-live .ml-embedded{max-width:560px;margin:0 auto}
+</style>
 </head>
 <body>
 
@@ -1823,6 +1819,8 @@
     .entry-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:22px 0}
     .entry-banner{display:block;text-align:left;text-decoration:none;cursor:pointer;width:100%}
     .entry-banner-img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:14px;border:1px solid var(--gold,#c9a227);display:block;margin:10px 0}
+    /* heavens-angels-artwork-credit-fix-dec28: credit pill in flow under cover, not absolute over the enter button (Carrie Dec 28, 2026) */
+    #panel-home .entry-banner>.visual-credit{position:static;left:auto;bottom:auto;transform:none;display:block;width:fit-content;max-width:100%;margin:2px auto 12px;text-align:center;white-space:normal}
     </style>
     <section class="merged-begin" aria-label="A Little Wonder — choose where to begin">
     <div class="rev-intro">
@@ -1850,11 +1848,19 @@
       <a class="card entry-banner" href="#panel-downloads" data-goto="downloads"><span class="tag">Free printables</span><h3>Downloads &amp; Activities</h3><img class="entry-banner-img" src="assets/krista-coloring-thumb.webp" alt="Seraphim Angel Krista coloring page from the free printable coloring pack" loading="lazy" /><p>Coloring pages, the treasure map, and the Advent prayer card to print at home.</p><div class="go"><span class="btn small gold">Get the free downloads →</span></div></a>
       <a class="card entry-banner" href="#panel-kids" data-goto="kids"><span class="tag">Create &amp; share</span><h3>For the Kids, by the Kids</h3><img class="entry-banner-img" src="assets/kids-by-kids-banner.webp" alt="Children creating stories and art in the Inspirit world" loading="lazy" /><p>Children create stories and art with the cherubs — parents send, Carrie approves.</p><div class="go"><span class="btn small gold">Start creating →</span></div></a>
       <a class="card entry-banner" href="#panel-community" data-goto="community"><span class="tag">Join us</span><h3>Community</h3><img class="entry-banner-img" src="assets/community-golden-gate-thumb.webp" alt="The golden gates of Inspirit, welcoming families in" loading="lazy" /><p>Follow along on Facebook and YouTube, and join the Inspirit family.</p><div class="go"><span class="btn small gold">Join the community →</span></div></a>
-      <a class="card entry-banner" href="#panel-about" data-goto="about"><span class="tag">About the creator</span><h3>About Us</h3><img class="entry-banner-img" src="assets/carrie-magalski-author-thumb.webp" alt="Carrie Magalski, author of Heaven's Angels and Creator of Inspirit: Cherubs in Training and Chronicles of Uriel, co-written with Max Wasa" loading="lazy" /><p>Meet Carrie Magalski and the story behind Inspirit Media and Heaven's Angels.</p><div class="go"><span class="btn small gold">Meet the creator →</span></div></a>
+      <a class="card entry-banner" href="#panel-about" data-goto="about"><span class="tag">About the creator</span><h3>About Us</h3><img class="entry-banner-img" src="assets/carrie-magalski-author-thumb.webp" alt="Carrie Magalski, author of Heaven's Angels and creator of Inspirit: Cherubs in Training and Chronicles of Uriel, developed and written with Max Wasa" loading="lazy" /><p>Meet Carrie Magalski and the story behind Inspirit Media and Heaven's Angels.</p><div class="go"><span class="btn small gold">Meet the creator →</span></div></a>
       <a class="card entry-banner" href="#panel-faq" data-goto="faq"><span class="tag">Questions</span><h3>Frequently Asked Questions</h3><img class="entry-banner-img" src="assets/hero-realm.webp" alt="The golden gates of Inspirit above a river of light through the clouds" loading="lazy" /><p>What Inspirit is, who the seven cherubs are, and how Virtue Quest works.</p><div class="go"><span class="btn small gold">Read the answers →</span></div></a>
     </div>
     </div>
     </section>
+
+    <!-- MailerLite signup wired Dec 28, 2026 (form h0Tz6Z, Inspirit Families) -->
+    <div class="signup-live" id="home-signup">
+      <h2>Join the Inspirit Family — get your free Seven Virtues pack</h2>
+      <p>Meet Jesse Justice, Thomas Truth, Hannah Hope, Francesca Faith, Peter Patience, Chloe Charity, and Laja Love. Join the Inspirit family list and we will welcome you by name and send the free <strong>Seven Virtues Activity Pack</strong> for ages 3–5 — one page per cherub, with a simple “Try It Together” activity and a hidden feather to hunt on every page.</p>
+      <div class="ml-embedded" data-form="h0Tz6Z"></div>
+      <p class="fineprint">Free printables, book news, and moments with the cherubs. We will never sell your email, and you can unsubscribe at any time. Please check your inbox to confirm your signup.</p>
+    </div>
 
     <h2 class="subh" id="rev-parents">For Parents &amp; Families</h2>
     <img class="home-banner-visual" src="assets/jesse-justice-virtues-at-home-dec21.webp" alt="Jesse Justice with his star, ready to teach the virtues at home" loading="lazy" />
@@ -1998,7 +2004,7 @@
     <div class="play-cta partner-cta" id="partner">
       <div>
         <h3>Co-production &amp; licensing</h3>
-        <p>The Inspirit universe is a multimedia series for children and families — spanning picture books, the <em>Inspirit: Virtue Quest</em> game, webisodes, music, and <em>Inspirit: Chronicles of Uriel</em> — created and written by Carrie Magalski and Max Wasa, and produced under Inspirit Media. Inspirit Media welcomes co-production and licensing inquiries for <em>Inspirit</em> and <em>Heaven's Angels</em> — animation and streaming, publishing, games, music, education, and character licensing and merchandise. Available now: the free Virtue Quest game, the “Angel Day” song and music video, character cards, coloring pages, and <em>Heaven's Angels</em>. In development: picture books, webisodes, and the wider <em>Inspirit: Chronicles of Uriel</em> world.</p>
+        <p>The Inspirit universe is a multimedia series for children and families — spanning picture books, the <em>Inspirit: Virtue Quest</em> game, webisodes, music, and <em>Inspirit: Chronicles of Uriel</em> — created by Carrie Magalski, developed and written with Max Wasa, and produced under Inspirit Media. Inspirit Media welcomes co-production and licensing inquiries for <em>Inspirit</em> and <em>Heaven's Angels</em> — animation and streaming, publishing, games, music, education, and character licensing and merchandise. Available now: the free Virtue Quest game, the “Angel Day” song and music video, character cards, coloring pages, and <em>Heaven's Angels</em>. In development: picture books, webisodes, and the wider <em>Inspirit: Chronicles of Uriel</em> world.</p>
       </div>
       <a class="btn play-now" style="white-space:normal;overflow-wrap:anywhere;text-align:center" href="mailto:carrie@immersionenterprises.com?subject=Partner%20with%20Inspirit%20Media">Partner with us — carrie@immersionenterprises.com</a>
     </div>
@@ -2006,7 +2012,7 @@
     <div class="rev-trust">
       <h2>Trust, Privacy &amp; Safety</h2>
       <p>Inspirit is made for children and families: no social networking, no public messaging, no behavioral advertising, and nothing a child sends is published without a parent or guardian and Carrie’s approval. Free downloads are here to print and enjoy at home.</p>
-      <p><strong>Created and written by Carrie Magalski and Max Wasa.</strong> Adapted from Inspirit, created and written by Carrie Magalski and Max Wasa. Adaptation by Carrie Magalski.</p>
+      <p><strong>Inspirit was created by Carrie Magalski, and developed and written with Max Wasa.</strong> Adapted from Inspirit, created by Carrie Magalski and developed and written with Max Wasa. Adaptation by Carrie Magalski.</p>
       <div class="rev-btns" style="justify-content:flex-start">
         <button class="btn gold" type="button" data-goto="about">Meet the creator</button>
         <button class="btn" type="button" data-goto="downloads">Free family downloads</button>
@@ -2042,7 +2048,7 @@
         <span class="tag">Play Free · Ages 3–5 · With Sound</span>
         <h3>✦ Ruby the Red-Nosed Reindeer</h3>
         <a class="embed-frame game game-banner" href="https://muse.ai/s/girl-rudolph-kids-game-ll73xtw9xwet9/OjvOYpEnsIm3amzQPtV3LgFTrNQgzIOXSKkoDWOEgp4" target="_blank" rel="noopener noreferrer" aria-label="Play Ruby the Red-Nosed Reindeer full screen"><img src="assets/ruby-reindeer-card.webp" alt="Ruby the Red-Nosed Reindeer, a sweet girl reindeer with a red bow and glowing nose, waving in a snowy Christmas village" loading="lazy" /><span class="embed-play">▶ Play Ruby — Free</span></a>
-        <p class="embed-fallback">Tap the picture and Ruby opens full screen, ready to play — turn your sound on! A first little Christmas gift from Inspirit; more of the Inspirit project is coming soon. Inspirit angels created and written by Carrie Magalski and Max Wasa.</p>
+        <p class="embed-fallback">Tap the picture and Ruby opens full screen, ready to play — turn your sound on! A first little Christmas gift from Inspirit; more of the Inspirit project is coming soon. Inspirit was created by Carrie Magalski, and developed and written with Max Wasa.</p>
       </div>
     <h2 class="subh">Angel picture books <span class="pill">Coming soon</span></h2>
     <p class="lede">Coming soon: seven <em>Inspirit: Cherubs in Training</em> picture books — short, gentle adventures for the very youngest readers, where each cherub's own story teaches the virtue they carry.</p>
@@ -2065,20 +2071,13 @@
     </div>
     <p><a class="btn" href="#panel-downloads" data-goto="downloads">Open Downloads — Treasures →</a></p>
 
-    <!-- EMAIL CAPTURE STAGED (Dec 11, 2026): DO NOT PUBLISH until MailerLite form endpoint replaces MAILERLITE_ACCOUNT_ID/MAILERLITE_FORM_ID below and a test signup + welcome email are verified. -->
-    <!--
-    <div class="signup" id="cherubs-signup">
-      <h3>Free gifts for your little one</h3>
-      <p>Join the Inspirit family list and we will send you the full cherub coloring pack and the Advent prayer card — free, with a welcome by name.</p>
-      <form class="signup-form" method="post" action="https://assets.mailerlite.com/jsonp/MAILERLITE_ACCOUNT_ID/forms/MAILERLITE_FORM_ID/subscribe" target="_blank">
-        <label>Your first name<input type="text" name="fields[name]" autocomplete="given-name" placeholder="First name" required /></label>
-        <label>Your email<input type="email" name="fields[email]" autocomplete="email" placeholder="you@example.com" required /></label>
-        <input type="hidden" name="ml-submit" value="1" />
-        <button class="btn gold" type="submit">Send my free gifts</button>
-      </form>
-      <p class="fineprint">Join the Inspirit family list for free printables, book news, and moments with the cherubs. We will never sell your email, and you can unsubscribe at any time.</p>
+    <!-- MailerLite signup wired Dec 28, 2026 (form h0Tz6Z, Inspirit Families) -->
+    <div class="signup-live" id="cherubs-signup">
+      <h3>Free gift for your little one</h3>
+      <p>Join the Inspirit family list and we will welcome you by name and send the free <strong>Seven Virtues Activity Pack</strong> — one page per cherub, a “Try It Together” activity for ages 3–5, and a hidden feather to hunt on every page.</p>
+      <div class="ml-embedded" data-form="h0Tz6Z"></div>
+      <p class="fineprint">Free printables, book news, and moments with the cherubs. We will never sell your email, and you can unsubscribe at any time. Please check your inbox to confirm your signup.</p>
     </div>
-    -->
 
     <div class="grid2" style="grid-template-columns:1fr">
       <div>
@@ -2174,7 +2173,7 @@
         <h3 class="inspirit-title">Inspirit: Chronicles of Uriel</h3>
         <p>The Inspirit novel for older readers, narrated by Archangel Uriel — the cherubs grown into the fuller story of the celestial realm, its angels, and the virtues lived at a deeper level.</p>
         <dl class="spec">
-          <dt>Written by</dt><dd>Carrie Magalski and Max Wasa</dd>
+          <dt>Created by</dt><dd>Carrie Magalski</dd><dt>Developed and written with</dt><dd>Max Wasa</dd>
           <dt>Copyright</dt><dd>© 2009</dd>
           <dt>Registered</dt><dd>Writers Guild of America #2070032</dd>
         </dl>
@@ -2341,7 +2340,7 @@
 
     <div class="book-block">
       <h3 class="book-h">About the author</h3>
-      <p>Carrie Magalski is a communicator, storyteller, and author who creates faith-inspired content for children and families through Inspirit Media. She is the author of <em>Heaven's Angels</em> (2015), narrated by Archangel Uriel and grounded in St. Thomas Aquinas' <em>Summa Theologica</em>, with artwork by Dona Gelsinger — and Creator of Inspirit: Cherubs in Training and Chronicles of Uriel, co-written with Max Wasa, where angels teach children the virtues: justice, truth, hope, faith, patience, charity, and love.</p>
+      <p>Carrie Magalski is a communicator, storyteller, and author who creates faith-inspired content for children and families through Inspirit Media. She is the author of <em>Heaven's Angels</em> (2015), narrated by Archangel Uriel and grounded in St. Thomas Aquinas' <em>Summa Theologica</em>, with artwork by Dona Gelsinger — and creator of Inspirit: Cherubs in Training and Chronicles of Uriel, developed and written with Max Wasa, where angels teach children the virtues: justice, truth, hope, faith, patience, charity, and love.</p>
       <p>The book, the game, the song, and the podcast serve one mission: hope, healing, and truth for every reader, especially families.</p>
       <p style="margin:18px 0 6px"><img src="assets/carrie-magalski-author-thumb.webp" alt="Carrie Magalski, author of Heaven's Angels" loading="lazy" style="width:120px;height:120px;object-fit:cover;border-radius:50%;border:2px solid var(--gold);display:block" /></p>
       <p style="margin:0 0 12px"><b>Carrie Magalski</b> · Author</p>
@@ -2358,7 +2357,7 @@
     <div class="grid2">
       <div>
         <p>Carrie Magalski is a communicator, storyteller, and author. She leads Inspirit Media, the home for her multimedia projects spanning film, television, radio, podcasts, print, and digital platforms — narrative-driven, faith-inspired content for children and families, centered on storytelling and virtues.</p>
-        <p>Through Inspirit Media she creates the children's series <em>Inspirit: Cherubs in Training</em> and <em>Inspirit: Chronicles of Uriel</em>, written with Max Wasa, and the workshop series <em>Inspirit: For the Kids, By the Kids</em>. The Inspirit family grows with the child, from the young cherubs teaching justice, truth, hope, faith, patience, charity, and love to the older angels of <em>Chronicles of Uriel</em>.</p>
+        <p>Through Inspirit Media she creates the children's series <em>Inspirit: Cherubs in Training</em> and <em>Inspirit: Chronicles of Uriel</em>, developed and written with Max Wasa, and the workshop series <em>Inspirit: For the Kids, By the Kids</em>. The Inspirit family grows with the child, from the young cherubs teaching justice, truth, hope, faith, patience, charity, and love to the older angels of <em>Chronicles of Uriel</em>.</p>
         <p>She is also the author of <em>Heaven's Angels</em> (2015), a journey through the choirs of angels drawn from St. Thomas Aquinas' <em>Summa Theologica</em> and narrated by Archangel Uriel, with artwork by Dona Gelsinger. The book, the game, the song, and the podcast serve one mission: hope, healing, and truth for every reader, especially families.</p>
         <h3 style="font-family:'Marcellus',serif;font-weight:400;font-size:1.25rem;margin:22px 0 8px">The Professional Side of Her Work</h3>
         <p>Carrie's creative work is grounded in years of leadership experience. As Founder and CEO of <a href="https://www.immersionenterprises.com" target="_blank" rel="noopener noreferrer">Immersion Enterprises, LLC</a>, she provides corporate trainings, team-building workshops, leadership development, and workforce solutions. She is also Director of Client Services at Terra Firma Consulting Services, LLC, where she leads higher-ed institutional renewal projects and program audits and creates thought-leadership multimedia content for higher education leaders.</p>
@@ -2455,20 +2454,13 @@
       <div class="card"><h3>Keep the gift</h3><img class="prayer-card-thumb" src="assets/advent-prayer-card-thumb.webp" width="480" height="621" loading="lazy" decoding="async" alt="An Advent Prayer card from Heaven's Angels, written by Carrie Magalski, artwork by Dona Gelsinger" style="display:block;width:min(220px,70%);height:auto;aspect-ratio:480/621;object-fit:contain;background:#fff;border:2px solid var(--gold);border-radius:12px;margin:8px auto" /><span class="visual-credit">Artwork by Dona Gelsinger</span><p>The Advent prayer card is free to download and print.</p><div class="go"><button class="btn small" data-goto="downloads">Download the prayer card →</button></div></div>
     </div>
 
-    <!-- EMAIL CAPTURE STAGED (Dec 11, 2026): DO NOT PUBLISH until MailerLite form endpoint replaces MAILERLITE_ACCOUNT_ID/MAILERLITE_FORM_ID below and a test signup + welcome email are verified. -->
-    <!--
-    <div class="signup" id="community-signup">
+    <!-- MailerLite signup wired Dec 28, 2026 (form h0Tz6Z, Inspirit Families) -->
+    <div class="signup-live" id="community-signup">
       <h3>Join the Inspirit family</h3>
-      <p>Be welcomed by name and receive your free gifts: the cherub coloring pack and the Advent prayer card, plus book news and moments with the cherubs.</p>
-      <form class="signup-form" method="post" action="https://assets.mailerlite.com/jsonp/MAILERLITE_ACCOUNT_ID/forms/MAILERLITE_FORM_ID/subscribe" target="_blank">
-        <label>Your first name<input type="text" name="fields[name]" autocomplete="given-name" placeholder="First name" required /></label>
-        <label>Your email<input type="email" name="fields[email]" autocomplete="email" placeholder="you@example.com" required /></label>
-        <input type="hidden" name="ml-submit" value="1" />
-        <button class="btn gold" type="submit">Send my free gifts</button>
-      </form>
-      <p class="fineprint">Join the Inspirit family list for free printables, book news, and moments with the cherubs. We will never sell your email, and you can unsubscribe at any time.</p>
+      <p>Be welcomed by name and receive your free <strong>Seven Virtues Activity Pack</strong> for ages 3–5, plus book news and moments with the cherubs.</p>
+      <div class="ml-embedded" data-form="h0Tz6Z"></div>
+      <p class="fineprint">Free printables, book news, and moments with the cherubs. We will never sell your email, and you can unsubscribe at any time. Please check your inbox to confirm your signup.</p>
     </div>
-    -->
 
     <h2 class="subh">Live from Facebook</h2>
     <p class="lede">The latest from our Facebook pages — read along here, or join us there.</p>
@@ -2580,7 +2572,7 @@
       </div>
       <div class="faq-item">
         <h3>What is Inspirit: Chronicles of Uriel?</h3>
-        <p>Inspirit: Chronicles of Uriel is the Inspirit story for older children, co-written by Carrie Magalski and Max Wasa. The same seven angels, now older, still teach the virtues in a more intense celestial world, going into battle with the other forces to save souls. The novel is copyright 2009 and registered with the Writers Guild of America (#2070032), and its pilot script is Walking with Grace.</p>
+        <p>Inspirit: Chronicles of Uriel is the Inspirit story for older children. Inspirit was created by Carrie Magalski, and developed and written with Max Wasa. The same seven angels, now older, still teach the virtues in a more intense celestial world, going into battle with the other forces to save souls. The novel is copyright 2009 and registered with the Writers Guild of America (#2070032), and its pilot script is Walking with Grace.</p>
       </div>
       <div class="faq-item">
         <h3>What is Inspirit: Virtue Quest?</h3>
@@ -2601,7 +2593,7 @@
   <style id="opt-dec19">:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 6px #102a5c}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}.opt-strip{background:#102a5c;color:#fff;border:2px solid #c9a227;border-radius:18px;padding:20px;margin:24px auto;max-width:980px}.opt-strip h2,.opt-strip p,.opt-strip li{color:#fff}.opt-strip a{color:#fff;font-weight:800;text-decoration:underline}.opt-days{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;padding:0;list-style:none}.opt-days li{background:#173a75;border:1px solid #c9a227;border-radius:12px;padding:12px}</style>
 <section class="opt-strip" aria-labelledby="opt-title"><h2 id="opt-title">Seven-Day Family Virtue Challenge</h2><p>One cherub, one virtue, one small real-life practice each day — with a parent or guardian. No accounts, no timers, no scores.</p><ol class="opt-days"><li><strong>Day 1</strong><br>Jesse — Justice<br>Share fairly.</li><li><strong>Day 2</strong><br>Thomas — Truth<br>Tell the truth with love.</li><li><strong>Day 3</strong><br>Hannah — Hope<br>Say one hopeful prayer.</li><li><strong>Day 4</strong><br>Francesca — Faith<br>Thank God and trust Him.</li><li><strong>Day 5</strong><br>Peter — Patience<br>Wait kindly for a turn.</li><li><strong>Day 6</strong><br>Chloe — Charity<br>Give or help someone.</li><li><strong>Day 7</strong><br>Laja — Love<br>Show caring love at home.</li></ol><p><a href="assets/inspirit-cherubs-coloring-pack.pdf">Download the free coloring pack</a> · <a href="assets/inspirit-treasure-map.pdf">Download the treasure map</a></p><p>Privacy &amp; safety: basic play asks for no child account or personal information. External videos and shops open outside Inspirit; a parent or guardian should supervise.</p></section><footer>
     <div>© 2026 Inspirit Media. All rights reserved.</div>
-    <div class="credit">Creator of Inspirit: Cherubs in Training and Chronicles of Uriel, co-written with Max Wasa</div> <div class="credit">Adapted from Inspirit, created and written by Carrie Magalski and Max Wasa. Adaptation by Carrie Magalski.</div>
+    <div class="credit">Inspirit was created by Carrie Magalski, and developed and written with Max Wasa</div> <div class="credit">Adapted from Inspirit, created by Carrie Magalski and developed and written with Max Wasa. Adaptation by Carrie Magalski.</div>
     <div class="credit">Heaven's Angels by Carrie Magalski, artwork by Dona Gelsinger · “Angel Day” theme song · Inspirit Media</div>
     <div class="credit"><a href="#panel-about" data-goto="about">About Us</a> · <a href="https://tinyurl.com/carriemagalski" target="_blank" rel="noopener noreferrer">Carrie Magalski — Author page</a></div>
   </footer>
@@ -3044,5 +3036,6 @@ document.querySelectorAll('[data-twinkle-go]').forEach(function(btn){btn.addEven
   loadFeeds();
 })();
 </script>
+<script>(function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[]).push(arguments);},l=d.createElement(e),l.async=1,l.src=u,n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})(window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');ml('account','2888580');</script>
 </body>
 </html>
